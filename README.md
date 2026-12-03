@@ -4,7 +4,7 @@ A university High Performance Computing project comparing three C++17 implementa
 
 Histogram equalization improves contrast by remapping intensities through the image's cumulative histogram. See [docs/algorithm.md](docs/algorithm.md).
 
-**Status:** project skeleton. Image I/O and the algorithms are not implemented yet.
+**Status:** image loading and saving work. The algorithms are not implemented yet.
 
 ## Objectives
 
@@ -15,7 +15,7 @@ Histogram equalization improves contrast by remapping intensities through the im
 
 - C++17 compiler (GCC 8+ or MSVC 2019+) and CMake 3.14+
 - OpenMP for `openmp`; an MPI implementation for `mpi` (Open MPI or MPICH on Linux, MS-MPI on Windows)
-- External image I/O library: not selected yet (preferred: stb). It will be used only to read and write images.
+- Image I/O: stb, included in `libraries/stb/` and used only to read and write images. Nothing to install.
 
 On Ubuntu: `sudo apt install build-essential cmake libopenmpi-dev openmpi-bin`
 
@@ -48,7 +48,7 @@ The dataset is in `Grayscale images/`. See [docs/project_structure.md](docs/proj
 
 - [x] Project structure and build system
 - [ ] Final dataset and inventory
-- [ ] Image I/O
+- [x] Image I/O
 - [ ] Sequential, OpenMP and MPI implementations
 - [ ] Correctness tests
 - [ ] Benchmarks and analysis

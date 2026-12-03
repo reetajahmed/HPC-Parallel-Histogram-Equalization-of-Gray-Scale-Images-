@@ -70,4 +70,9 @@ if(PHE_BUILD_TESTS)
         add_test(NAME ${name} COMMAND test_${name})
         set_tests_properties(${name} PROPERTIES SKIP_RETURN_CODE 77)
     endforeach()
+
+    # This test also uses stb directly, to compare with the original channels.
+    target_include_directories(test_image_loading SYSTEM PRIVATE ${PROJECT_SOURCE_DIR}/libraries)
+    target_compile_definitions(test_image_loading PRIVATE
+        PHE_DATASET_DIR="${PROJECT_SOURCE_DIR}/Grayscale images")
 endif()

@@ -1,10 +1,10 @@
 # Tests
 
-All tests are placeholders: they exit with code 77, which CTest reports as *Skipped*.
+`test_image_loading` works. The other tests are placeholders: they exit with code 77, which CTest reports as *Skipped*.
 
-| File | Will verify |
+| File | Verifies (or will verify) |
 |---|---|
-| `test_image_loading.cpp` | Loading, one-channel buffers, errors on bad files |
+| `test_image_loading.cpp` | Every dataset image loads as one gray channel; save/load round trip; errors on bad files |
 | `test_sequential.cpp` | Sequential implementation |
 | `test_openmp.cpp` | OpenMP implementation at several thread counts |
 | `test_mpi.cpp` | MPI implementation, including uneven pixel distributions |

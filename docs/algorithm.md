@@ -1,10 +1,12 @@
 # Algorithm
 
+Follows the steps in the [project description](HPC%20Projects%20Fall%202026.pdf) (Project #4).
+
 1. Read the grayscale image.
 2. Histogram: `H(i)` = number of pixels with intensity `i` (256 bins).
-3. `CDF(i) = H(0) + ... + H(i)`
-4. `CDF_min` = first nonzero CDF value.
-5. `LUT(i) = round((CDF(i) - CDF_min) / (N - CDF_min) * 255)`
+3. Probability: `P(i) = H(i) / N`
+4. Cumulative probability: `P(0) + ... + P(i)`, which equals `CDF(i) / N` where `CDF(i) = H(0) + ... + H(i)`
+5. `LUT(i) = floor(CDF(i) / N * 255)`
 6. `Output(x,y) = LUT(Input(x,y))`
 7. Save the result.
 
@@ -14,7 +16,15 @@
 
 Identical output across versions depends on all three following these:
 
-- **Rounding:** halves round up. Using integers avoids floating-point differences: with `d = N - CDF_min`, `LUT(i) = (2*255*(CDF(i) - CDF_min) + d) / (2*d)`.
-- **Bins below the first used intensity** (`CDF(i) < CDF_min`): `LUT(i) = 0`. Check before subtracting, since counts are unsigned.
-- **Constant image** (`N == CDF_min`): identity LUT, so the image is unchanged.
-- **Output format:** lossless, never JPEG.
+- **Integers:** `LUT(i) = (CDF(i) * 255) / N` with 64-bit unsigned counts. Integer division floors exactly, while summing floating-point probabilities can floor to the wrong value.
+- **Constant image:** no special case; every pixel becomes 255.
+- **Output format:** lossless (PNG or BMP), never JPEG.
+
+## Worked example
+
+The project description scales a 16-pixel image to 20 instead of 255. Expected mapping:
+
+| Intensity | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Count | 1 | 3 | 3 | 2 | 2 | 1 | 3 | 1 |
+| LUT | 1 | 5 | 8 | 11 | 13 | 15 | 18 | 20 |

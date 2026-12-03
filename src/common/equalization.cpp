@@ -5,7 +5,7 @@
 namespace phe {
 
 // TODO
-Lut buildLut(const Cdf&, std::uint64_t, std::uint64_t) {
+Lut buildLut(const Cdf&, std::uint64_t, unsigned char) {
     throw std::logic_error("buildLut: not implemented");
 }
 

@@ -12,10 +12,7 @@ constexpr std::size_t kBins = 256;
 using Histogram = std::array<std::uint64_t, kBins>;
 using Cdf = std::array<std::uint64_t, kBins>;
 
-// CDF(i) = H(0) + ... + H(i)
+// CDF(i) = H(0) + ... + H(i), as counts (not probabilities).
 Cdf computeCdf(const Histogram& histogram);
-
-// First nonzero CDF value.
-std::uint64_t findCdfMin(const Cdf& cdf);
 
 }  // namespace phe
