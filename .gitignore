@@ -1,0 +1,26 @@
+# Build
+/build*/
+/out/
+/.vs/
+CMakeUserPresets.json
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Temporary
+*.tmp
+*.log
+*~
+
+# Generated output images (keep the folders)
+/output/*/*
+!/output/*/.gitkeep
+
+# Temporary benchmark files
+/results/raw/tmp_*
