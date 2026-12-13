@@ -70,9 +70,12 @@ if(PHE_BUILD_TESTS)
     foreach(name image_loading sequential openmp mpi correctness)
         add_executable(test_${name} tests/test_${name}.cpp)
         target_link_libraries(test_${name} PRIVATE phe_common)
-        add_test(NAME ${name} COMMAND test_${name})
-        set_tests_properties(${name} PROPERTIES SKIP_RETURN_CODE 77)
     endforeach()
+    # Without MPI, test_mpi and test_correctness run alone and report Skipped.
+    foreach(name image_loading sequential openmp)
+        add_test(NAME ${name} COMMAND test_${name})
+    endforeach()
+    target_link_libraries(test_sequential PRIVATE sequential_impl)
 
     # This test also uses stb directly, to compare with the original channels.
     target_include_directories(test_image_loading SYSTEM PRIVATE ${PROJECT_SOURCE_DIR}/libraries)
@@ -84,4 +87,34 @@ if(PHE_BUILD_TESTS)
         target_link_libraries(test_openmp PRIVATE openmp_impl sequential_impl)
         target_compile_definitions(test_openmp PRIVATE PHE_HAVE_OPENMP)
     endif()
+
+    # The MPI tests are started by mpiexec/mpirun. test_mpi runs with several
+    # process counts, including ones that do not divide the pixel counts.
+    if(TARGET mpi_impl)
+        target_link_libraries(test_mpi PRIVATE mpi_impl sequential_impl)
+        target_compile_definitions(test_mpi PRIVATE PHE_HAVE_MPI)
+        foreach(np 1 2 3 4 7)
+            add_test(NAME mpi_np${np} COMMAND ${MPIEXEC_EXECUTABLE} ${MPIEXEC_NUMPROC_FLAG} ${np}
+                     ${MPIEXEC_PREFLAGS} $<TARGET_FILE:test_mpi> ${MPIEXEC_POSTFLAGS})
+        endforeach()
+    else()
+        add_test(NAME mpi COMMAND test_mpi)
+    endif()
+
+    # All three versions must give identical pixels on synthetic images and
+    # the whole dataset.
+    target_compile_definitions(test_correctness PRIVATE
+        PHE_DATASET_DIR="${PROJECT_SOURCE_DIR}/Grayscale images")
+    if(TARGET mpi_impl AND TARGET openmp_impl)
+        target_link_libraries(test_correctness PRIVATE mpi_impl openmp_impl sequential_impl)
+        target_compile_definitions(test_correctness PRIVATE PHE_HAVE_OPENMP PHE_HAVE_MPI)
+        add_test(NAME correctness COMMAND ${MPIEXEC_EXECUTABLE} ${MPIEXEC_NUMPROC_FLAG} 4
+                 ${MPIEXEC_PREFLAGS} $<TARGET_FILE:test_correctness> ${MPIEXEC_POSTFLAGS})
+    else()
+        add_test(NAME correctness COMMAND test_correctness)
+    endif()
+
+    # Exit code 77 means "not built with this dependency": CTest shows Skipped.
+    get_property(all_tests DIRECTORY PROPERTY TESTS)
+    set_tests_properties(${all_tests} PROPERTIES SKIP_RETURN_CODE 77)
 endif()
