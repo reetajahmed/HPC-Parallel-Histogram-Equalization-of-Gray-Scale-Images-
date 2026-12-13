@@ -9,6 +9,14 @@
 using namespace std;
 using namespace phe;
 
+/*
+1. Receiving the image path.
+2. Loading the image.
+3. Calling the Sequential implementation.
+4. Saving the equalized image.
+5. Measuring and printing execution times.
+6. Handling errors.*/
+
 namespace {
 
 // Returns the file name without folder and extension:
