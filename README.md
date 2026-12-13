@@ -4,7 +4,7 @@ A university High Performance Computing project comparing three C++17 implementa
 
 Histogram equalization improves contrast by remapping intensities through the image's cumulative histogram. See [docs/algorithm.md](docs/algorithm.md).
 
-**Status:** image loading and saving work. The algorithms are not implemented yet.
+**Status:** image I/O and the sequential, OpenMP and MPI versions work.
 
 ## Objectives
 
@@ -30,7 +30,7 @@ Build one version with `--target sequential`, `--target openmp` or `--target mpi
 
 ## Run
 
-The programs accept these arguments already, but report "not implemented" (exit code 3).
+Run from the project root: outputs are written to `output/<version>/<image>_equalized.png`.
 
 ```bash
 ./build/sequential "Grayscale images/image.jpg"
@@ -39,6 +39,20 @@ mpirun -np 4 ./build/mpi "Grayscale images/image.jpg"
 ```
 
 With Visual Studio the executables are in `build\Release\`, and MPI is started with `mpiexec -n 4`.
+
+The OpenMP thread count is the optional argument; without it, OpenMP's default is used (`OMP_NUM_THREADS` if set, otherwise one per logical core):
+
+```bash
+OMP_NUM_THREADS=4 ./build/openmp "Grayscale images/image.jpg"
+```
+
+## Benchmark (sequential vs OpenMP)
+
+`benchmark_openmp` loads each image once and times both versions on the same pixels, without I/O (histogram + CDF/LUT + transform). It reports the median of several runs, the speedup and the efficiency for 1, 2, 4, ... threads up to the OpenMP default, and checks that the outputs are identical.
+
+```bash
+./build/benchmark_openmp "Grayscale images" 7 results/raw/openmp_benchmark.csv
+```
 
 ## Layout
 
@@ -49,6 +63,7 @@ The dataset is in `Grayscale images/`. See [docs/project_structure.md](docs/proj
 - [x] Project structure and build system
 - [ ] Final dataset and inventory
 - [x] Image I/O
-- [ ] Sequential, OpenMP and MPI implementations
-- [ ] Correctness tests
+- [x] Sequential and OpenMP implementations
+- [x] MPI implementation
+- [ ] Correctness tests (OpenMP: done, `test_openmp`)
 - [ ] Benchmarks and analysis

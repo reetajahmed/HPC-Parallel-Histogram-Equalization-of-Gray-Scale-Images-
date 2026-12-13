@@ -45,6 +45,9 @@ if(PHE_BUILD_OPENMP)
         target_link_libraries(openmp_impl PUBLIC phe_common OpenMP::OpenMP_CXX)
         add_executable(openmp src/openmp/main.cpp)
         target_link_libraries(openmp PRIVATE openmp_impl)
+        # Sequential vs OpenMP timings on the same loaded image (no I/O).
+        add_executable(benchmark_openmp src/openmp/benchmark.cpp)
+        target_link_libraries(benchmark_openmp PRIVATE openmp_impl sequential_impl)
     else()
         message(WARNING "OpenMP not found: the 'openmp' target is disabled")
     endif()
@@ -75,4 +78,10 @@ if(PHE_BUILD_TESTS)
     target_include_directories(test_image_loading SYSTEM PRIVATE ${PROJECT_SOURCE_DIR}/libraries)
     target_compile_definitions(test_image_loading PRIVATE
         PHE_DATASET_DIR="${PROJECT_SOURCE_DIR}/Grayscale images")
+
+    # Compares OpenMP with sequential; reports Skipped when OpenMP is missing.
+    if(TARGET openmp_impl)
+        target_link_libraries(test_openmp PRIVATE openmp_impl sequential_impl)
+        target_compile_definitions(test_openmp PRIVATE PHE_HAVE_OPENMP)
+    endif()
 endif()
