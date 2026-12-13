@@ -8,7 +8,7 @@ _CPU, cores, RAM, OS, compiler and flags, MPI version._
 ## Method
 _Images, thread and process counts, repetitions, statistic reported._
 
-Stages: load, histogram, CDF and LUT, transform, save, total.
+Stages: load, histogram, CDF and LUT, transform, save, total. MPI also reports scatter and gather (the communication), which are 0 for the other versions.
 
 ## Execution times
 
