@@ -1,0 +1,3660 @@
+Image:      Grayscale images/cat.jpeg (275 x 183, 50325 pixels)
+Output:     output/mpi/cat_equalized.png
+Processes:  1
+Load:       0.3912 ms
+Scatter:    0.0303 ms
+Histogram:  0.0256 ms
+CDF + LUT:  0.0011 ms
+Transform:  0.0151 ms
+Gather:     0.0199 ms
+Save:       3.8554 ms
+Total:      4.3582 ms
+
+Image:      Grayscale images/cat.jpeg (275 x 183, 50325 pixels)
+Output:     output/mpi/cat_equalized.png
+Processes:  1
+Load:       0.5281 ms
+Scatter:    0.0371 ms
+Histogram:  0.0319 ms
+CDF + LUT:  0.0015 ms
+Transform:  0.0352 ms
+Gather:     0.0254 ms
+Save:       4.6187 ms
+Total:      5.303 ms
+
+Image:      Grayscale images/cat.jpeg (275 x 183, 50325 pixels)
+Output:     output/mpi/cat_equalized.png
+Processes:  1
+Load:       0.3853 ms
+Scatter:    0.0289 ms
+Histogram:  0.0249 ms
+CDF + LUT:  0.001 ms
+Transform:  0.0284 ms
+Gather:     0.0194 ms
+Save:       3.8873 ms
+Total:      4.3962 ms
+
+Image:      Grayscale images/cat.jpeg (275 x 183, 50325 pixels)
+Output:     output/mpi/cat_equalized.png
+Processes:  1
+Load:       0.3501 ms
+Scatter:    0.0249 ms
+Histogram:  0.0251 ms
+CDF + LUT:  0.001 ms
+Transform:  0.0154 ms
+Gather:     0.018 ms
+Save:       4.1248 ms
+Total:      4.5761 ms
+
+Image:      Grayscale images/cat.jpeg (275 x 183, 50325 pixels)
+Output:     output/mpi/cat_equalized.png
+Processes:  1
+Load:       0.3976 ms
+Scatter:    0.0318 ms
+Histogram:  0.0249 ms
+CDF + LUT:  0.001 ms
+Transform:  0.0329 ms
+Gather:     0.0216 ms
+Save:       3.9009 ms
+Total:      4.4322 ms
+
+Image:      Grayscale images/pexels-75310099-11506598.jpg (2103 x 3264, 6864192 pixels)
+Output:     output/mpi/pexels-75310099-11506598_equalized.png
+Processes:  1
+Load:       44.9021 ms
+Scatter:    1.7889 ms
+Histogram:  2.0469 ms
+CDF + LUT:  0.0013 ms
+Transform:  3.2144 ms
+Gather:     1.8017 ms
+Save:       392.881 ms
+Total:      447.077 ms
+
+Image:      Grayscale images/pexels-75310099-11506598.jpg (2103 x 3264, 6864192 pixels)
+Output:     output/mpi/pexels-75310099-11506598_equalized.png
+Processes:  1
+Load:       45.4298 ms
+Scatter:    1.9303 ms
+Histogram:  2.0366 ms
+CDF + LUT:  0.0013 ms
+Transform:  3.2106 ms
+Gather:     1.9142 ms
+Save:       397.301 ms
+Total:      452.273 ms
+
+Image:      Grayscale images/pexels-75310099-11506598.jpg (2103 x 3264, 6864192 pixels)
+Output:     output/mpi/pexels-75310099-11506598_equalized.png
+Processes:  1
+Load:       45.0305 ms
+Scatter:    1.8294 ms
+Histogram:  2.0241 ms
+CDF + LUT:  0.0015 ms
+Transform:  3.1145 ms
+Gather:     1.7578 ms
+Save:       402.241 ms
+Total:      456.427 ms
+
+Image:      Grayscale images/pexels-75310099-11506598.jpg (2103 x 3264, 6864192 pixels)
+Output:     output/mpi/pexels-75310099-11506598_equalized.png
+Processes:  1
+Load:       45.7828 ms
+Scatter:    2.0089 ms
+Histogram:  2.0841 ms
+CDF + LUT:  0.0015 ms
+Transform:  3.1948 ms
+Gather:     1.8617 ms
+Save:       428.829 ms
+Total:      484.236 ms
+
+Image:      Grayscale images/pexels-75310099-11506598.jpg (2103 x 3264, 6864192 pixels)
+Output:     output/mpi/pexels-75310099-11506598_equalized.png
+Processes:  1
+Load:       43.7608 ms
+Scatter:    1.8168 ms
+Histogram:  2.0039 ms
+CDF + LUT:  0.001 ms
+Transform:  3.3936 ms
+Gather:     1.9281 ms
+Save:       386.615 ms
+Total:      439.946 ms
+
+Image:      Grayscale images/pexels-78565064-9646500.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-78565064-9646500_equalized.png
+Processes:  1
+Load:       139.615 ms
+Scatter:    6.5611 ms
+Histogram:  10.1083 ms
+CDF + LUT:  0.0011 ms
+Transform:  11.6673 ms
+Gather:     6.5163 ms
+Save:       1304.39 ms
+Total:      1480.27 ms
+
+Image:      Grayscale images/pexels-78565064-9646500.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-78565064-9646500_equalized.png
+Processes:  1
+Load:       133.055 ms
+Scatter:    6.6576 ms
+Histogram:  8.921 ms
+CDF + LUT:  0.0014 ms
+Transform:  11.2608 ms
+Gather:     6.8729 ms
+Save:       1296.55 ms
+Total:      1464.75 ms
+
+Image:      Grayscale images/pexels-78565064-9646500.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-78565064-9646500_equalized.png
+Processes:  1
+Load:       135.083 ms
+Scatter:    6.6872 ms
+Histogram:  8.4627 ms
+CDF + LUT:  0.0013 ms
+Transform:  10.9504 ms
+Gather:     6.433 ms
+Save:       1342.24 ms
+Total:      1511.31 ms
+
+Image:      Grayscale images/pexels-78565064-9646500.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-78565064-9646500_equalized.png
+Processes:  1
+Load:       134.149 ms
+Scatter:    6.4983 ms
+Histogram:  9.0589 ms
+CDF + LUT:  0.0012 ms
+Transform:  11.7673 ms
+Gather:     6.4681 ms
+Save:       1321.74 ms
+Total:      1491.15 ms
+
+Image:      Grayscale images/pexels-78565064-9646500.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-78565064-9646500_equalized.png
+Processes:  1
+Load:       139.484 ms
+Scatter:    7.6862 ms
+Histogram:  9.8731 ms
+CDF + LUT:  0.0011 ms
+Transform:  11.1185 ms
+Gather:     6.3692 ms
+Save:       1349.78 ms
+Total:      1525.72 ms
+
+Image:      Grayscale images/pexels-alaritammsalu-8273649.jpg (5610 x 3740, 20981400 pixels)
+Output:     output/mpi/pexels-alaritammsalu-8273649_equalized.png
+Processes:  1
+Load:       134.903 ms
+Scatter:    5.6353 ms
+Histogram:  7.4909 ms
+CDF + LUT:  0.0012 ms
+Transform:  9.6509 ms
+Gather:     5.6187 ms
+Save:       1086.93 ms
+Total:      1251.64 ms
+
+Image:      Grayscale images/pexels-alaritammsalu-8273649.jpg (5610 x 3740, 20981400 pixels)
+Output:     output/mpi/pexels-alaritammsalu-8273649_equalized.png
+Processes:  1
+Load:       136.692 ms
+Scatter:    6.0979 ms
+Histogram:  8.1683 ms
+CDF + LUT:  0.0012 ms
+Transform:  10.4344 ms
+Gather:     5.9472 ms
+Save:       1094.56 ms
+Total:      1263.11 ms
+
+Image:      Grayscale images/pexels-alaritammsalu-8273649.jpg (5610 x 3740, 20981400 pixels)
+Output:     output/mpi/pexels-alaritammsalu-8273649_equalized.png
+Processes:  1
+Load:       135.6 ms
+Scatter:    6.1084 ms
+Histogram:  7.1772 ms
+CDF + LUT:  0.0013 ms
+Transform:  9.6492 ms
+Gather:     6.0389 ms
+Save:       1091 ms
+Total:      1256.8 ms
+
+Image:      Grayscale images/pexels-alaritammsalu-8273649.jpg (5610 x 3740, 20981400 pixels)
+Output:     output/mpi/pexels-alaritammsalu-8273649_equalized.png
+Processes:  1
+Load:       135.04 ms
+Scatter:    5.5273 ms
+Histogram:  7.4696 ms
+CDF + LUT:  0.0012 ms
+Transform:  9.6562 ms
+Gather:     5.794 ms
+Save:       1122.62 ms
+Total:      1287.35 ms
+
+Image:      Grayscale images/pexels-alaritammsalu-8273649.jpg (5610 x 3740, 20981400 pixels)
+Output:     output/mpi/pexels-alaritammsalu-8273649_equalized.png
+Processes:  1
+Load:       141.514 ms
+Scatter:    6.9294 ms
+Histogram:  7.7495 ms
+CDF + LUT:  0.0015 ms
+Transform:  9.7463 ms
+Gather:     6.3571 ms
+Save:       1153.58 ms
+Total:      1327.27 ms
+
+Image:      Grayscale images/pexels-alexeydemidov-11458665.jpg (3000 x 2001, 6003000 pixels)
+Output:     output/mpi/pexels-alexeydemidov-11458665_equalized.png
+Processes:  1
+Load:       133.972 ms
+Scatter:    2.8675 ms
+Histogram:  5.2057 ms
+CDF + LUT:  0.0025 ms
+Transform:  9.5043 ms
+Gather:     3.1414 ms
+Save:       809.555 ms
+Total:      965.492 ms
+
+Image:      Grayscale images/pexels-alexeydemidov-11458665.jpg (3000 x 2001, 6003000 pixels)
+Output:     output/mpi/pexels-alexeydemidov-11458665_equalized.png
+Processes:  1
+Load:       129.761 ms
+Scatter:    3.5062 ms
+Histogram:  6.4392 ms
+CDF + LUT:  0.0022 ms
+Transform:  8.5422 ms
+Gather:     3.2769 ms
+Save:       892.044 ms
+Total:      1044.67 ms
+
+Image:      Grayscale images/pexels-alexeydemidov-11458665.jpg (3000 x 2001, 6003000 pixels)
+Output:     output/mpi/pexels-alexeydemidov-11458665_equalized.png
+Processes:  1
+Load:       113.321 ms
+Scatter:    2.4074 ms
+Histogram:  3.6988 ms
+CDF + LUT:  0.0014 ms
+Transform:  6.5876 ms
+Gather:     2.071 ms
+Save:       835.916 ms
+Total:      964.584 ms
+
+Image:      Grayscale images/pexels-alexeydemidov-11458665.jpg (3000 x 2001, 6003000 pixels)
+Output:     output/mpi/pexels-alexeydemidov-11458665_equalized.png
+Processes:  1
+Load:       113.659 ms
+Scatter:    2.9413 ms
+Histogram:  6.7803 ms
+CDF + LUT:  0.0025 ms
+Transform:  7.8579 ms
+Gather:     3.0719 ms
+Save:       881.277 ms
+Total:      1016.52 ms
+
+Image:      Grayscale images/pexels-alexeydemidov-11458665.jpg (3000 x 2001, 6003000 pixels)
+Output:     output/mpi/pexels-alexeydemidov-11458665_equalized.png
+Processes:  1
+Load:       146.03 ms
+Scatter:    3.6292 ms
+Histogram:  6.71 ms
+CDF + LUT:  0.0025 ms
+Transform:  8.2052 ms
+Gather:     2.7265 ms
+Save:       1002.99 ms
+Total:      1171.34 ms
+
+Image:      Grayscale images/pexels-alexia-rodighiero-3927605-5858368.jpg (3264 x 4921, 16062144 pixels)
+Output:     output/mpi/pexels-alexia-rodighiero-3927605-5858368_equalized.png
+Processes:  1
+Load:       224.553 ms
+Scatter:    9.4081 ms
+Histogram:  14.3855 ms
+CDF + LUT:  0.0023 ms
+Transform:  16.307 ms
+Gather:     7.7226 ms
+Save:       2164.52 ms
+Total:      2438.34 ms
+
+Image:      Grayscale images/pexels-alexia-rodighiero-3927605-5858368.jpg (3264 x 4921, 16062144 pixels)
+Output:     output/mpi/pexels-alexia-rodighiero-3927605-5858368_equalized.png
+Processes:  1
+Load:       267.03 ms
+Scatter:    17.5259 ms
+Histogram:  29.8009 ms
+CDF + LUT:  0.0021 ms
+Transform:  36.6455 ms
+Gather:     13.0224 ms
+Save:       2485.72 ms
+Total:      2852.12 ms
+
+Image:      Grayscale images/pexels-alexia-rodighiero-3927605-5858368.jpg (3264 x 4921, 16062144 pixels)
+Output:     output/mpi/pexels-alexia-rodighiero-3927605-5858368_equalized.png
+Processes:  1
+Load:       208.034 ms
+Scatter:    6.0061 ms
+Histogram:  7.6247 ms
+CDF + LUT:  0.0019 ms
+Transform:  10.8753 ms
+Gather:     5.9701 ms
+Save:       10319.8 ms
+Total:      10560 ms
+
+Image:      Grayscale images/pexels-alexia-rodighiero-3927605-5858368.jpg (3264 x 4921, 16062144 pixels)
+Output:     output/mpi/pexels-alexia-rodighiero-3927605-5858368_equalized.png
+Processes:  1
+Load:       214.037 ms
+Scatter:    8.1666 ms
+Histogram:  16.4931 ms
+CDF + LUT:  0.0023 ms
+Transform:  24.8311 ms
+Gather:     10.9812 ms
+Save:       2153.84 ms
+Total:      2431.59 ms
+
+Image:      Grayscale images/pexels-alexia-rodighiero-3927605-5858368.jpg (3264 x 4921, 16062144 pixels)
+Output:     output/mpi/pexels-alexia-rodighiero-3927605-5858368_equalized.png
+Processes:  1
+Load:       235.24 ms
+Scatter:    7.2314 ms
+Histogram:  15.3201 ms
+CDF + LUT:  0.0015 ms
+Transform:  17.7536 ms
+Gather:     9.528 ms
+Save:       2118.66 ms
+Total:      2405.95 ms
+
+Image:      Grayscale images/pexels-amanda-mallinson-3488676-5210897.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-amanda-mallinson-3488676-5210897_equalized.png
+Processes:  1
+Load:       205.934 ms
+Scatter:    16.3858 ms
+Histogram:  40.2204 ms
+CDF + LUT:  0.0024 ms
+Transform:  26.3591 ms
+Gather:     12.5947 ms
+Save:       1194.99 ms
+Total:      1498.58 ms
+
+Image:      Grayscale images/pexels-amanda-mallinson-3488676-5210897.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-amanda-mallinson-3488676-5210897_equalized.png
+Processes:  1
+Load:       209.669 ms
+Scatter:    13.9598 ms
+Histogram:  41.3217 ms
+CDF + LUT:  0.0015 ms
+Transform:  31.516 ms
+Gather:     14.8605 ms
+Save:       1293.27 ms
+Total:      1608.67 ms
+
+Image:      Grayscale images/pexels-amanda-mallinson-3488676-5210897.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-amanda-mallinson-3488676-5210897_equalized.png
+Processes:  1
+Load:       184.028 ms
+Scatter:    12.3216 ms
+Histogram:  33.6841 ms
+CDF + LUT:  0.0023 ms
+Transform:  30.1396 ms
+Gather:     14.0314 ms
+Save:       1074.11 ms
+Total:      1350.82 ms
+
+Image:      Grayscale images/pexels-amanda-mallinson-3488676-5210897.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-amanda-mallinson-3488676-5210897_equalized.png
+Processes:  1
+Load:       253.273 ms
+Scatter:    16.4148 ms
+Histogram:  46.751 ms
+CDF + LUT:  0.0015 ms
+Transform:  28.6469 ms
+Gather:     14.6624 ms
+Save:       1181.93 ms
+Total:      1545.12 ms
+
+Image:      Grayscale images/pexels-amanda-mallinson-3488676-5210897.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-amanda-mallinson-3488676-5210897_equalized.png
+Processes:  1
+Load:       238.032 ms
+Scatter:    14.9685 ms
+Histogram:  44.7079 ms
+CDF + LUT:  0.0021 ms
+Transform:  34.4659 ms
+Gather:     13.7566 ms
+Save:       947.323 ms
+Total:      1295.7 ms
+
+Image:      Grayscale images/pexels-anirudh-kumar-169880037-13953912.jpg (2268 x 4032, 9144576 pixels)
+Output:     output/mpi/pexels-anirudh-kumar-169880037-13953912_equalized.png
+Processes:  1
+Load:       73.4447 ms
+Scatter:    3.1982 ms
+Histogram:  6.03 ms
+CDF + LUT:  0.0016 ms
+Transform:  4.4471 ms
+Gather:     2.5144 ms
+Save:       388.351 ms
+Total:      478.681 ms
+
+Image:      Grayscale images/pexels-anirudh-kumar-169880037-13953912.jpg (2268 x 4032, 9144576 pixels)
+Output:     output/mpi/pexels-anirudh-kumar-169880037-13953912_equalized.png
+Processes:  1
+Load:       71.444 ms
+Scatter:    2.4867 ms
+Histogram:  5.3061 ms
+CDF + LUT:  0.0012 ms
+Transform:  4.1077 ms
+Gather:     2.2406 ms
+Save:       379.735 ms
+Total:      465.913 ms
+
+Image:      Grayscale images/pexels-anirudh-kumar-169880037-13953912.jpg (2268 x 4032, 9144576 pixels)
+Output:     output/mpi/pexels-anirudh-kumar-169880037-13953912_equalized.png
+Processes:  1
+Load:       71.7898 ms
+Scatter:    2.4223 ms
+Histogram:  5.3058 ms
+CDF + LUT:  0.0017 ms
+Transform:  4.1164 ms
+Gather:     2.2733 ms
+Save:       372.938 ms
+Total:      459.433 ms
+
+Image:      Grayscale images/pexels-anirudh-kumar-169880037-13953912.jpg (2268 x 4032, 9144576 pixels)
+Output:     output/mpi/pexels-anirudh-kumar-169880037-13953912_equalized.png
+Processes:  1
+Load:       72.0163 ms
+Scatter:    2.4088 ms
+Histogram:  5.3679 ms
+CDF + LUT:  0.0011 ms
+Transform:  4.0987 ms
+Gather:     2.6419 ms
+Save:       377.776 ms
+Total:      464.887 ms
+
+Image:      Grayscale images/pexels-anirudh-kumar-169880037-13953912.jpg (2268 x 4032, 9144576 pixels)
+Output:     output/mpi/pexels-anirudh-kumar-169880037-13953912_equalized.png
+Processes:  1
+Load:       71.4926 ms
+Scatter:    2.3964 ms
+Histogram:  5.3725 ms
+CDF + LUT:  0.0015 ms
+Transform:  4.2363 ms
+Gather:     2.4047 ms
+Save:       367.336 ms
+Total:      453.788 ms
+
+Image:      Grayscale images/pexels-antonio-moreira-2152962173-32766622.jpg (1728 x 3072, 5308416 pixels)
+Output:     output/mpi/pexels-antonio-moreira-2152962173-32766622_equalized.png
+Processes:  1
+Load:       29.8555 ms
+Scatter:    1.3962 ms
+Histogram:  2.2414 ms
+CDF + LUT:  0.0014 ms
+Transform:  2.4719 ms
+Gather:     1.4214 ms
+Save:       189.592 ms
+Total:      227.374 ms
+
+Image:      Grayscale images/pexels-antonio-moreira-2152962173-32766622.jpg (1728 x 3072, 5308416 pixels)
+Output:     output/mpi/pexels-antonio-moreira-2152962173-32766622_equalized.png
+Processes:  1
+Load:       28.202 ms
+Scatter:    1.3786 ms
+Histogram:  2.2449 ms
+CDF + LUT:  0.0014 ms
+Transform:  2.5493 ms
+Gather:     1.258 ms
+Save:       190.355 ms
+Total:      226.358 ms
+
+Image:      Grayscale images/pexels-antonio-moreira-2152962173-32766622.jpg (1728 x 3072, 5308416 pixels)
+Output:     output/mpi/pexels-antonio-moreira-2152962173-32766622_equalized.png
+Processes:  1
+Load:       27.6675 ms
+Scatter:    1.4795 ms
+Histogram:  2.2386 ms
+CDF + LUT:  0.0012 ms
+Transform:  2.4751 ms
+Gather:     1.4839 ms
+Save:       186.5 ms
+Total:      222.243 ms
+
+Image:      Grayscale images/pexels-antonio-moreira-2152962173-32766622.jpg (1728 x 3072, 5308416 pixels)
+Output:     output/mpi/pexels-antonio-moreira-2152962173-32766622_equalized.png
+Processes:  1
+Load:       27.5728 ms
+Scatter:    1.3722 ms
+Histogram:  2.2205 ms
+CDF + LUT:  0.0012 ms
+Transform:  2.3831 ms
+Gather:     1.3005 ms
+Save:       189.489 ms
+Total:      224.684 ms
+
+Image:      Grayscale images/pexels-antonio-moreira-2152962173-32766622.jpg (1728 x 3072, 5308416 pixels)
+Output:     output/mpi/pexels-antonio-moreira-2152962173-32766622_equalized.png
+Processes:  1
+Load:       27.7623 ms
+Scatter:    1.4798 ms
+Histogram:  2.2541 ms
+CDF + LUT:  0.0012 ms
+Transform:  2.3779 ms
+Gather:     1.2333 ms
+Save:       186.852 ms
+Total:      222.278 ms
+
+Image:      Grayscale images/pexels-austin-sullivan-48171954-13975735.jpg (3648 x 5472, 19961856 pixels)
+Output:     output/mpi/pexels-austin-sullivan-48171954-13975735_equalized.png
+Processes:  1
+Load:       132.474 ms
+Scatter:    5.2183 ms
+Histogram:  15.5037 ms
+CDF + LUT:  0.0013 ms
+Transform:  9.3791 ms
+Gather:     5.2849 ms
+Save:       768.584 ms
+Total:      937.626 ms
+
+Image:      Grayscale images/pexels-austin-sullivan-48171954-13975735.jpg (3648 x 5472, 19961856 pixels)
+Output:     output/mpi/pexels-austin-sullivan-48171954-13975735_equalized.png
+Processes:  1
+Load:       262.827 ms
+Scatter:    9.9976 ms
+Histogram:  33.4858 ms
+CDF + LUT:  0.0023 ms
+Transform:  26.6009 ms
+Gather:     10.9697 ms
+Save:       2025.6 ms
+Total:      2372.56 ms
+
+Image:      Grayscale images/pexels-austin-sullivan-48171954-13975735.jpg (3648 x 5472, 19961856 pixels)
+Output:     output/mpi/pexels-austin-sullivan-48171954-13975735_equalized.png
+Processes:  1
+Load:       139.154 ms
+Scatter:    5.5722 ms
+Histogram:  15.287 ms
+CDF + LUT:  0.0013 ms
+Transform:  9.7884 ms
+Gather:     5.8075 ms
+Save:       801.046 ms
+Total:      977.809 ms
+
+Image:      Grayscale images/pexels-austin-sullivan-48171954-13975735.jpg (3648 x 5472, 19961856 pixels)
+Output:     output/mpi/pexels-austin-sullivan-48171954-13975735_equalized.png
+Processes:  1
+Load:       133.503 ms
+Scatter:    5.4182 ms
+Histogram:  15.3721 ms
+CDF + LUT:  0.0012 ms
+Transform:  9.1264 ms
+Gather:     5.5127 ms
+Save:       766.453 ms
+Total:      936.535 ms
+
+Image:      Grayscale images/pexels-austin-sullivan-48171954-13975735.jpg (3648 x 5472, 19961856 pixels)
+Output:     output/mpi/pexels-austin-sullivan-48171954-13975735_equalized.png
+Processes:  1
+Load:       134.692 ms
+Scatter:    5.7186 ms
+Histogram:  15.5534 ms
+CDF + LUT:  0.0012 ms
+Transform:  9.1388 ms
+Gather:     5.3277 ms
+Save:       803.392 ms
+Total:      974.932 ms
+
+Image:      Grayscale images/pexels-betulbatmaz-15264401.jpg (1984 x 2976, 5904384 pixels)
+Output:     output/mpi/pexels-betulbatmaz-15264401_equalized.png
+Processes:  1
+Load:       54.4475 ms
+Scatter:    1.5081 ms
+Histogram:  1.5166 ms
+CDF + LUT:  0.0013 ms
+Transform:  2.7045 ms
+Gather:     1.4355 ms
+Save:       336.193 ms
+Total:      398.165 ms
+
+Image:      Grayscale images/pexels-betulbatmaz-15264401.jpg (1984 x 2976, 5904384 pixels)
+Output:     output/mpi/pexels-betulbatmaz-15264401_equalized.png
+Processes:  1
+Load:       53.9694 ms
+Scatter:    1.6567 ms
+Histogram:  1.4863 ms
+CDF + LUT:  0.0012 ms
+Transform:  2.6629 ms
+Gather:     1.512 ms
+Save:       338.098 ms
+Total:      399.791 ms
+
+Image:      Grayscale images/pexels-betulbatmaz-15264401.jpg (1984 x 2976, 5904384 pixels)
+Output:     output/mpi/pexels-betulbatmaz-15264401_equalized.png
+Processes:  1
+Load:       54.2616 ms
+Scatter:    1.5286 ms
+Histogram:  1.5244 ms
+CDF + LUT:  0.0013 ms
+Transform:  2.6691 ms
+Gather:     1.4178 ms
+Save:       338.671 ms
+Total:      400.432 ms
+
+Image:      Grayscale images/pexels-betulbatmaz-15264401.jpg (1984 x 2976, 5904384 pixels)
+Output:     output/mpi/pexels-betulbatmaz-15264401_equalized.png
+Processes:  1
+Load:       54.4738 ms
+Scatter:    1.5318 ms
+Histogram:  1.5125 ms
+CDF + LUT:  0.0012 ms
+Transform:  2.6441 ms
+Gather:     1.3679 ms
+Save:       352.421 ms
+Total:      414.304 ms
+
+Image:      Grayscale images/pexels-betulbatmaz-15264401.jpg (1984 x 2976, 5904384 pixels)
+Output:     output/mpi/pexels-betulbatmaz-15264401_equalized.png
+Processes:  1
+Load:       54.8512 ms
+Scatter:    1.5414 ms
+Histogram:  1.5052 ms
+CDF + LUT:  0.0013 ms
+Transform:  2.7188 ms
+Gather:     1.5547 ms
+Save:       333.001 ms
+Total:      395.788 ms
+
+Image:      Grayscale images/pexels-bnwtake0405-11526449.jpg (3000 x 4502, 13506000 pixels)
+Output:     output/mpi/pexels-bnwtake0405-11526449_equalized.png
+Processes:  1
+Load:       126.586 ms
+Scatter:    3.9375 ms
+Histogram:  4.1908 ms
+CDF + LUT:  0.0015 ms
+Transform:  6.5942 ms
+Gather:     3.5274 ms
+Save:       773.35 ms
+Total:      918.995 ms
+
+Image:      Grayscale images/pexels-bnwtake0405-11526449.jpg (3000 x 4502, 13506000 pixels)
+Output:     output/mpi/pexels-bnwtake0405-11526449_equalized.png
+Processes:  1
+Load:       128.313 ms
+Scatter:    3.8391 ms
+Histogram:  4.902 ms
+CDF + LUT:  0.0013 ms
+Transform:  6.534 ms
+Gather:     3.9346 ms
+Save:       800.076 ms
+Total:      948.467 ms
+
+Image:      Grayscale images/pexels-bnwtake0405-11526449.jpg (3000 x 4502, 13506000 pixels)
+Output:     output/mpi/pexels-bnwtake0405-11526449_equalized.png
+Processes:  1
+Load:       124.273 ms
+Scatter:    3.7814 ms
+Histogram:  3.6722 ms
+CDF + LUT:  0.0015 ms
+Transform:  6.1956 ms
+Gather:     3.6868 ms
+Save:       773.326 ms
+Total:      915.744 ms
+
+Image:      Grayscale images/pexels-bnwtake0405-11526449.jpg (3000 x 4502, 13506000 pixels)
+Output:     output/mpi/pexels-bnwtake0405-11526449_equalized.png
+Processes:  1
+Load:       125.822 ms
+Scatter:    3.741 ms
+Histogram:  3.714 ms
+CDF + LUT:  0.0016 ms
+Transform:  6.1083 ms
+Gather:     3.6861 ms
+Save:       789.154 ms
+Total:      933.03 ms
+
+Image:      Grayscale images/pexels-bnwtake0405-11526449.jpg (3000 x 4502, 13506000 pixels)
+Output:     output/mpi/pexels-bnwtake0405-11526449_equalized.png
+Processes:  1
+Load:       124.704 ms
+Scatter:    3.6002 ms
+Histogram:  4.1207 ms
+CDF + LUT:  0.0014 ms
+Transform:  6.4042 ms
+Gather:     3.7716 ms
+Save:       770.778 ms
+Total:      914.179 ms
+
+Image:      Grayscale images/pexels-caspersomia-15987197.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-caspersomia-15987197_equalized.png
+Processes:  1
+Load:       194.002 ms
+Scatter:    7.2724 ms
+Histogram:  7.7777 ms
+CDF + LUT:  0.0012 ms
+Transform:  11.1408 ms
+Gather:     6.4218 ms
+Save:       1402.96 ms
+Total:      1631.01 ms
+
+Image:      Grayscale images/pexels-caspersomia-15987197.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-caspersomia-15987197_equalized.png
+Processes:  1
+Load:       195.681 ms
+Scatter:    6.6643 ms
+Histogram:  6.3737 ms
+CDF + LUT:  0.0011 ms
+Transform:  10.9088 ms
+Gather:     6.7116 ms
+Save:       1392.62 ms
+Total:      1620.34 ms
+
+Image:      Grayscale images/pexels-caspersomia-15987197.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-caspersomia-15987197_equalized.png
+Processes:  1
+Load:       192.837 ms
+Scatter:    6.6026 ms
+Histogram:  6.5411 ms
+CDF + LUT:  0.0014 ms
+Transform:  12.0556 ms
+Gather:     6.8159 ms
+Save:       1382.59 ms
+Total:      1608.83 ms
+
+Image:      Grayscale images/pexels-caspersomia-15987197.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-caspersomia-15987197_equalized.png
+Processes:  1
+Load:       199.562 ms
+Scatter:    6.5323 ms
+Histogram:  7.33 ms
+CDF + LUT:  0.0012 ms
+Transform:  11.5366 ms
+Gather:     6.4863 ms
+Save:       1382.29 ms
+Total:      1615.13 ms
+
+Image:      Grayscale images/pexels-caspersomia-15987197.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-caspersomia-15987197_equalized.png
+Processes:  1
+Load:       202.714 ms
+Scatter:    6.6928 ms
+Histogram:  7.6836 ms
+CDF + LUT:  0.0014 ms
+Transform:  11.6976 ms
+Gather:     6.587 ms
+Save:       1366.63 ms
+Total:      1603.38 ms
+
+Image:      Grayscale images/pexels-cebrayil-usubov-719714968-18360620.jpg (2624 x 3936, 10328064 pixels)
+Output:     output/mpi/pexels-cebrayil-usubov-719714968-18360620_equalized.png
+Processes:  1
+Load:       90.6437 ms
+Scatter:    2.7139 ms
+Histogram:  2.7468 ms
+CDF + LUT:  0.0013 ms
+Transform:  4.965 ms
+Gather:     2.6679 ms
+Save:       596.771 ms
+Total:      701.132 ms
+
+Image:      Grayscale images/pexels-cebrayil-usubov-719714968-18360620.jpg (2624 x 3936, 10328064 pixels)
+Output:     output/mpi/pexels-cebrayil-usubov-719714968-18360620_equalized.png
+Processes:  1
+Load:       90.9201 ms
+Scatter:    2.835 ms
+Histogram:  2.7205 ms
+CDF + LUT:  0.0013 ms
+Transform:  4.6891 ms
+Gather:     2.6171 ms
+Save:       606.842 ms
+Total:      711.248 ms
+
+Image:      Grayscale images/pexels-cebrayil-usubov-719714968-18360620.jpg (2624 x 3936, 10328064 pixels)
+Output:     output/mpi/pexels-cebrayil-usubov-719714968-18360620_equalized.png
+Processes:  1
+Load:       93.3512 ms
+Scatter:    2.8085 ms
+Histogram:  2.8268 ms
+CDF + LUT:  0.0012 ms
+Transform:  4.701 ms
+Gather:     2.6814 ms
+Save:       603.586 ms
+Total:      710.635 ms
+
+Image:      Grayscale images/pexels-cebrayil-usubov-719714968-18360620.jpg (2624 x 3936, 10328064 pixels)
+Output:     output/mpi/pexels-cebrayil-usubov-719714968-18360620_equalized.png
+Processes:  1
+Load:       91.1241 ms
+Scatter:    2.7713 ms
+Histogram:  2.7368 ms
+CDF + LUT:  0.0012 ms
+Transform:  4.6112 ms
+Gather:     2.6736 ms
+Save:       601.566 ms
+Total:      706.109 ms
+
+Image:      Grayscale images/pexels-cebrayil-usubov-719714968-18360620.jpg (2624 x 3936, 10328064 pixels)
+Output:     output/mpi/pexels-cebrayil-usubov-719714968-18360620_equalized.png
+Processes:  1
+Load:       93.3651 ms
+Scatter:    2.8328 ms
+Histogram:  3.2847 ms
+CDF + LUT:  0.0014 ms
+Transform:  5.2108 ms
+Gather:     2.8363 ms
+Save:       602.951 ms
+Total:      711.119 ms
+
+Image:      Grayscale images/pexels-chris-f-38966-9934813.jpg (2717 x 3587, 9745879 pixels)
+Output:     output/mpi/pexels-chris-f-38966-9934813_equalized.png
+Processes:  1
+Load:       101.75 ms
+Scatter:    3.6389 ms
+Histogram:  5.7617 ms
+CDF + LUT:  0.0013 ms
+Transform:  6.7557 ms
+Gather:     3.6459 ms
+Save:       711.205 ms
+Total:      833.517 ms
+
+Image:      Grayscale images/pexels-chris-f-38966-9934813.jpg (2717 x 3587, 9745879 pixels)
+Output:     output/mpi/pexels-chris-f-38966-9934813_equalized.png
+Processes:  1
+Load:       78.189 ms
+Scatter:    2.8245 ms
+Histogram:  4.1027 ms
+CDF + LUT:  0.0016 ms
+Transform:  4.9862 ms
+Gather:     2.8343 ms
+Save:       630.044 ms
+Total:      723.637 ms
+
+Image:      Grayscale images/pexels-chris-f-38966-9934813.jpg (2717 x 3587, 9745879 pixels)
+Output:     output/mpi/pexels-chris-f-38966-9934813_equalized.png
+Processes:  1
+Load:       63.1356 ms
+Scatter:    2.8908 ms
+Histogram:  4.6092 ms
+CDF + LUT:  0.001 ms
+Transform:  5.3161 ms
+Gather:     3.5551 ms
+Save:       513.984 ms
+Total:      594.148 ms
+
+Image:      Grayscale images/pexels-chris-f-38966-9934813.jpg (2717 x 3587, 9745879 pixels)
+Output:     output/mpi/pexels-chris-f-38966-9934813_equalized.png
+Processes:  1
+Load:       93.7519 ms
+Scatter:    4.5826 ms
+Histogram:  6.8212 ms
+CDF + LUT:  0.0016 ms
+Transform:  8.3955 ms
+Gather:     7.9364 ms
+Save:       581.708 ms
+Total:      704.48 ms
+
+Image:      Grayscale images/pexels-chris-f-38966-9934813.jpg (2717 x 3587, 9745879 pixels)
+Output:     output/mpi/pexels-chris-f-38966-9934813_equalized.png
+Processes:  1
+Load:       62.4368 ms
+Scatter:    2.6706 ms
+Histogram:  3.6195 ms
+CDF + LUT:  0.0013 ms
+Transform:  4.5142 ms
+Gather:     2.6245 ms
+Save:       578.252 ms
+Total:      656.01 ms
+
+Image:      Grayscale images/pexels-daniel-trylski-13603741.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-daniel-trylski-13603741_equalized.png
+Processes:  1
+Load:       228.224 ms
+Scatter:    6.9113 ms
+Histogram:  6.8873 ms
+CDF + LUT:  0.0012 ms
+Transform:  11.1067 ms
+Gather:     6.8463 ms
+Save:       1419.1 ms
+Total:      1680.64 ms
+
+Image:      Grayscale images/pexels-daniel-trylski-13603741.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-daniel-trylski-13603741_equalized.png
+Processes:  1
+Load:       221.28 ms
+Scatter:    6.4555 ms
+Histogram:  6.7652 ms
+CDF + LUT:  0.0012 ms
+Transform:  10.8323 ms
+Gather:     6.821 ms
+Save:       1377.65 ms
+Total:      1631.16 ms
+
+Image:      Grayscale images/pexels-daniel-trylski-13603741.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-daniel-trylski-13603741_equalized.png
+Processes:  1
+Load:       494.871 ms
+Scatter:    12.3062 ms
+Histogram:  22.3513 ms
+CDF + LUT:  0.0019 ms
+Transform:  27.3139 ms
+Gather:     11.3811 ms
+Save:       3821.39 ms
+Total:      4393.31 ms
+
+Image:      Grayscale images/pexels-daniel-trylski-13603741.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-daniel-trylski-13603741_equalized.png
+Processes:  1
+Load:       508.078 ms
+Scatter:    12.4983 ms
+Histogram:  24.1066 ms
+CDF + LUT:  0.0016 ms
+Transform:  31.3876 ms
+Gather:     13.478 ms
+Save:       3303.44 ms
+Total:      3896.39 ms
+
+Image:      Grayscale images/pexels-daniel-trylski-13603741.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-daniel-trylski-13603741_equalized.png
+Processes:  1
+Load:       502.533 ms
+Scatter:    12.2164 ms
+Histogram:  17.1805 ms
+CDF + LUT:  0.0022 ms
+Transform:  29.2701 ms
+Gather:     15.1886 ms
+Save:       1608.54 ms
+Total:      2188.79 ms
+
+Image:      Grayscale images/pexels-dunigan-31105149.jpg (1944 x 2592, 5038848 pixels)
+Output:     output/mpi/pexels-dunigan-31105149_equalized.png
+Processes:  1
+Load:       24.9838 ms
+Scatter:    1.7694 ms
+Histogram:  2.7632 ms
+CDF + LUT:  0.0013 ms
+Transform:  2.2794 ms
+Gather:     1.3449 ms
+Save:       187.435 ms
+Total:      220.921 ms
+
+Image:      Grayscale images/pexels-dunigan-31105149.jpg (1944 x 2592, 5038848 pixels)
+Output:     output/mpi/pexels-dunigan-31105149_equalized.png
+Processes:  1
+Load:       27.4047 ms
+Scatter:    1.5488 ms
+Histogram:  2.7816 ms
+CDF + LUT:  0.0013 ms
+Transform:  2.319 ms
+Gather:     1.218 ms
+Save:       191.993 ms
+Total:      227.61 ms
+
+Image:      Grayscale images/pexels-dunigan-31105149.jpg (1944 x 2592, 5038848 pixels)
+Output:     output/mpi/pexels-dunigan-31105149_equalized.png
+Processes:  1
+Load:       24.9326 ms
+Scatter:    1.3501 ms
+Histogram:  2.786 ms
+CDF + LUT:  0.0013 ms
+Transform:  2.2796 ms
+Gather:     1.1557 ms
+Save:       191.508 ms
+Total:      224.367 ms
+
+Image:      Grayscale images/pexels-dunigan-31105149.jpg (1944 x 2592, 5038848 pixels)
+Output:     output/mpi/pexels-dunigan-31105149_equalized.png
+Processes:  1
+Load:       24.3182 ms
+Scatter:    1.3251 ms
+Histogram:  2.7624 ms
+CDF + LUT:  0.0012 ms
+Transform:  2.239 ms
+Gather:     1.1784 ms
+Save:       188.632 ms
+Total:      220.757 ms
+
+Image:      Grayscale images/pexels-dunigan-31105149.jpg (1944 x 2592, 5038848 pixels)
+Output:     output/mpi/pexels-dunigan-31105149_equalized.png
+Processes:  1
+Load:       25.5805 ms
+Scatter:    1.6532 ms
+Histogram:  3.0223 ms
+CDF + LUT:  0.0013 ms
+Transform:  2.3055 ms
+Gather:     1.2423 ms
+Save:       184.938 ms
+Total:      219.08 ms
+
+Image:      Grayscale images/pexels-efrem-efre-2786187-14393553.jpg (6960 x 4640, 32294400 pixels)
+Output:     output/mpi/pexels-efrem-efre-2786187-14393553_equalized.png
+Processes:  1
+Load:       206.809 ms
+Scatter:    10.2572 ms
+Histogram:  17.063 ms
+CDF + LUT:  0.0015 ms
+Transform:  16.1111 ms
+Gather:     10.072 ms
+Save:       1261.58 ms
+Total:      1523.82 ms
+
+Image:      Grayscale images/pexels-efrem-efre-2786187-14393553.jpg (6960 x 4640, 32294400 pixels)
+Output:     output/mpi/pexels-efrem-efre-2786187-14393553_equalized.png
+Processes:  1
+Load:       200.943 ms
+Scatter:    9.3136 ms
+Histogram:  16.4986 ms
+CDF + LUT:  0.0014 ms
+Transform:  15.0645 ms
+Gather:     9.8603 ms
+Save:       1269.57 ms
+Total:      1523.15 ms
+
+Image:      Grayscale images/pexels-efrem-efre-2786187-14393553.jpg (6960 x 4640, 32294400 pixels)
+Output:     output/mpi/pexels-efrem-efre-2786187-14393553_equalized.png
+Processes:  1
+Load:       201.971 ms
+Scatter:    9.1224 ms
+Histogram:  16.255 ms
+CDF + LUT:  0.0012 ms
+Transform:  18.1729 ms
+Gather:     12.461 ms
+Save:       1323 ms
+Total:      1583.41 ms
+
+Image:      Grayscale images/pexels-efrem-efre-2786187-14393553.jpg (6960 x 4640, 32294400 pixels)
+Output:     output/mpi/pexels-efrem-efre-2786187-14393553_equalized.png
+Processes:  1
+Load:       200.821 ms
+Scatter:    9.0069 ms
+Histogram:  16.1841 ms
+CDF + LUT:  0.0014 ms
+Transform:  14.9585 ms
+Gather:     8.7077 ms
+Save:       1278.53 ms
+Total:      1529.98 ms
+
+Image:      Grayscale images/pexels-efrem-efre-2786187-14393553.jpg (6960 x 4640, 32294400 pixels)
+Output:     output/mpi/pexels-efrem-efre-2786187-14393553_equalized.png
+Processes:  1
+Load:       202.558 ms
+Scatter:    9.0886 ms
+Histogram:  17.4897 ms
+CDF + LUT:  0.0013 ms
+Transform:  15.7346 ms
+Gather:     9.7506 ms
+Save:       1247.84 ms
+Total:      1504.57 ms
+
+Image:      Grayscale images/pexels-emir-bozkurt-237273318-14725545.jpg (6123 x 4082, 24994086 pixels)
+Output:     output/mpi/pexels-emir-bozkurt-237273318-14725545_equalized.png
+Processes:  1
+Load:       199.361 ms
+Scatter:    6.779 ms
+Histogram:  10.6809 ms
+CDF + LUT:  0.0013 ms
+Transform:  11.696 ms
+Gather:     7.4573 ms
+Save:       1309.84 ms
+Total:      1547.3 ms
+
+Image:      Grayscale images/pexels-emir-bozkurt-237273318-14725545.jpg (6123 x 4082, 24994086 pixels)
+Output:     output/mpi/pexels-emir-bozkurt-237273318-14725545_equalized.png
+Processes:  1
+Load:       196.804 ms
+Scatter:    7.7496 ms
+Histogram:  11.1323 ms
+CDF + LUT:  0.0014 ms
+Transform:  11.6835 ms
+Gather:     6.9409 ms
+Save:       1279.86 ms
+Total:      1515.72 ms
+
+Image:      Grayscale images/pexels-emir-bozkurt-237273318-14725545.jpg (6123 x 4082, 24994086 pixels)
+Output:     output/mpi/pexels-emir-bozkurt-237273318-14725545_equalized.png
+Processes:  1
+Load:       203.006 ms
+Scatter:    7.4654 ms
+Histogram:  11.1805 ms
+CDF + LUT:  0.0014 ms
+Transform:  11.8877 ms
+Gather:     7.3784 ms
+Save:       1286.71 ms
+Total:      1529.11 ms
+
+Image:      Grayscale images/pexels-emir-bozkurt-237273318-14725545.jpg (6123 x 4082, 24994086 pixels)
+Output:     output/mpi/pexels-emir-bozkurt-237273318-14725545_equalized.png
+Processes:  1
+Load:       195.898 ms
+Scatter:    7.4595 ms
+Histogram:  10.5463 ms
+CDF + LUT:  0.0014 ms
+Transform:  11.4877 ms
+Gather:     6.8645 ms
+Save:       1306.29 ms
+Total:      1540.01 ms
+
+Image:      Grayscale images/pexels-emir-bozkurt-237273318-14725545.jpg (6123 x 4082, 24994086 pixels)
+Output:     output/mpi/pexels-emir-bozkurt-237273318-14725545_equalized.png
+Processes:  1
+Load:       198.537 ms
+Scatter:    7.113 ms
+Histogram:  11.6624 ms
+CDF + LUT:  0.0012 ms
+Transform:  12.3139 ms
+Gather:     6.9552 ms
+Save:       1303.89 ms
+Total:      1541.94 ms
+
+Image:      Grayscale images/pexels-esten-erbol-3870791-10850090.jpg (6000 x 8000, 48000000 pixels)
+Output:     output/mpi/pexels-esten-erbol-3870791-10850090_equalized.png
+Processes:  1
+Load:       370.509 ms
+Scatter:    14.6005 ms
+Histogram:  25.5857 ms
+CDF + LUT:  0.0014 ms
+Transform:  24.1296 ms
+Gather:     13.549 ms
+Save:       2328.04 ms
+Total:      2779.3 ms
+
+Image:      Grayscale images/pexels-esten-erbol-3870791-10850090.jpg (6000 x 8000, 48000000 pixels)
+Output:     output/mpi/pexels-esten-erbol-3870791-10850090_equalized.png
+Processes:  1
+Load:       367.651 ms
+Scatter:    14.9269 ms
+Histogram:  26.9937 ms
+CDF + LUT:  0.0013 ms
+Transform:  24.361 ms
+Gather:     14.7474 ms
+Save:       2296.82 ms
+Total:      2749.22 ms
+
+Image:      Grayscale images/pexels-esten-erbol-3870791-10850090.jpg (6000 x 8000, 48000000 pixels)
+Output:     output/mpi/pexels-esten-erbol-3870791-10850090_equalized.png
+Processes:  1
+Load:       358.138 ms
+Scatter:    13.3985 ms
+Histogram:  25.3586 ms
+CDF + LUT:  0.0016 ms
+Transform:  22.536 ms
+Gather:     13.9326 ms
+Save:       2231.56 ms
+Total:      2668.1 ms
+
+Image:      Grayscale images/pexels-esten-erbol-3870791-10850090.jpg (6000 x 8000, 48000000 pixels)
+Output:     output/mpi/pexels-esten-erbol-3870791-10850090_equalized.png
+Processes:  1
+Load:       373.114 ms
+Scatter:    14.2897 ms
+Histogram:  25.9839 ms
+CDF + LUT:  0.0014 ms
+Transform:  23.6253 ms
+Gather:     14.4119 ms
+Save:       2264.54 ms
+Total:      2718.7 ms
+
+Image:      Grayscale images/pexels-esten-erbol-3870791-10850090.jpg (6000 x 8000, 48000000 pixels)
+Output:     output/mpi/pexels-esten-erbol-3870791-10850090_equalized.png
+Processes:  1
+Load:       358.917 ms
+Scatter:    13.6391 ms
+Histogram:  26.1383 ms
+CDF + LUT:  0.001 ms
+Transform:  22.1415 ms
+Gather:     13.3517 ms
+Save:       2255.16 ms
+Total:      2692.05 ms
+
+Image:      Grayscale images/pexels-explorer23-6000589.jpg (5573 x 3781, 21071513 pixels)
+Output:     output/mpi/pexels-explorer23-6000589_equalized.png
+Processes:  1
+Load:       165.715 ms
+Scatter:    6.0996 ms
+Histogram:  6.8712 ms
+CDF + LUT:  0.0013 ms
+Transform:  10.5702 ms
+Gather:     5.7679 ms
+Save:       1198.91 ms
+Total:      1395.2 ms
+
+Image:      Grayscale images/pexels-explorer23-6000589.jpg (5573 x 3781, 21071513 pixels)
+Output:     output/mpi/pexels-explorer23-6000589_equalized.png
+Processes:  1
+Load:       162.092 ms
+Scatter:    5.6823 ms
+Histogram:  6.7577 ms
+CDF + LUT:  0.0014 ms
+Transform:  10.0217 ms
+Gather:     5.6629 ms
+Save:       1185.27 ms
+Total:      1376.72 ms
+
+Image:      Grayscale images/pexels-explorer23-6000589.jpg (5573 x 3781, 21071513 pixels)
+Output:     output/mpi/pexels-explorer23-6000589_equalized.png
+Processes:  1
+Load:       156.175 ms
+Scatter:    5.6616 ms
+Histogram:  6.0834 ms
+CDF + LUT:  0.0014 ms
+Transform:  9.6924 ms
+Gather:     5.6505 ms
+Save:       1179.26 ms
+Total:      1363.86 ms
+
+Image:      Grayscale images/pexels-explorer23-6000589.jpg (5573 x 3781, 21071513 pixels)
+Output:     output/mpi/pexels-explorer23-6000589_equalized.png
+Processes:  1
+Load:       157.494 ms
+Scatter:    5.8931 ms
+Histogram:  6.0842 ms
+CDF + LUT:  0.0012 ms
+Transform:  10.4738 ms
+Gather:     8.4815 ms
+Save:       1220.59 ms
+Total:      1410.57 ms
+
+Image:      Grayscale images/pexels-explorer23-6000589.jpg (5573 x 3781, 21071513 pixels)
+Output:     output/mpi/pexels-explorer23-6000589_equalized.png
+Processes:  1
+Load:       155.75 ms
+Scatter:    5.612 ms
+Histogram:  6.14 ms
+CDF + LUT:  0.0012 ms
+Transform:  9.7413 ms
+Gather:     5.8409 ms
+Save:       1180.27 ms
+Total:      1364.94 ms
+
+Image:      Grayscale images/pexels-eyupcan-timur-424989336-23893588.jpg (3744 x 5616, 21026304 pixels)
+Output:     output/mpi/pexels-eyupcan-timur-424989336-23893588_equalized.png
+Processes:  1
+Load:       128.526 ms
+Scatter:    5.8376 ms
+Histogram:  8.6015 ms
+CDF + LUT:  0.0012 ms
+Transform:  10.4668 ms
+Gather:     5.8751 ms
+Save:       1042.82 ms
+Total:      1203.34 ms
+
+Image:      Grayscale images/pexels-eyupcan-timur-424989336-23893588.jpg (3744 x 5616, 21026304 pixels)
+Output:     output/mpi/pexels-eyupcan-timur-424989336-23893588_equalized.png
+Processes:  1
+Load:       122.649 ms
+Scatter:    5.7532 ms
+Histogram:  7.7531 ms
+CDF + LUT:  0.0011 ms
+Transform:  9.6205 ms
+Gather:     5.8536 ms
+Save:       1055.26 ms
+Total:      1208.11 ms
+
+Image:      Grayscale images/pexels-eyupcan-timur-424989336-23893588.jpg (3744 x 5616, 21026304 pixels)
+Output:     output/mpi/pexels-eyupcan-timur-424989336-23893588_equalized.png
+Processes:  1
+Load:       131.78 ms
+Scatter:    7.2994 ms
+Histogram:  8.5988 ms
+CDF + LUT:  0.0016 ms
+Transform:  10.4953 ms
+Gather:     6.5564 ms
+Save:       1059.22 ms
+Total:      1225.19 ms
+
+Image:      Grayscale images/pexels-eyupcan-timur-424989336-23893588.jpg (3744 x 5616, 21026304 pixels)
+Output:     output/mpi/pexels-eyupcan-timur-424989336-23893588_equalized.png
+Processes:  1
+Load:       125.947 ms
+Scatter:    5.8984 ms
+Histogram:  7.9107 ms
+CDF + LUT:  0.0012 ms
+Transform:  9.6541 ms
+Gather:     5.9974 ms
+Save:       1065.76 ms
+Total:      1222.46 ms
+
+Image:      Grayscale images/pexels-eyupcan-timur-424989336-23893588.jpg (3744 x 5616, 21026304 pixels)
+Output:     output/mpi/pexels-eyupcan-timur-424989336-23893588_equalized.png
+Processes:  1
+Load:       123.007 ms
+Scatter:    5.7925 ms
+Histogram:  8.218 ms
+CDF + LUT:  0.0012 ms
+Transform:  9.834 ms
+Gather:     5.9091 ms
+Save:       1049.41 ms
+Total:      1203.39 ms
+
+Image:      Grayscale images/pexels-fearvi-5440443.jpg (2592 x 3888, 10077696 pixels)
+Output:     output/mpi/pexels-fearvi-5440443_equalized.png
+Processes:  1
+Load:       77.8954 ms
+Scatter:    2.6916 ms
+Histogram:  3.2143 ms
+CDF + LUT:  0.0012 ms
+Transform:  4.5942 ms
+Gather:     2.6663 ms
+Save:       559.182 ms
+Total:      650.836 ms
+
+Image:      Grayscale images/pexels-fearvi-5440443.jpg (2592 x 3888, 10077696 pixels)
+Output:     output/mpi/pexels-fearvi-5440443_equalized.png
+Processes:  1
+Load:       79.3696 ms
+Scatter:    2.7749 ms
+Histogram:  3.2135 ms
+CDF + LUT:  0.0012 ms
+Transform:  4.9709 ms
+Gather:     3.2768 ms
+Save:       576.236 ms
+Total:      670.569 ms
+
+Image:      Grayscale images/pexels-fearvi-5440443.jpg (2592 x 3888, 10077696 pixels)
+Output:     output/mpi/pexels-fearvi-5440443_equalized.png
+Processes:  1
+Load:       75.6946 ms
+Scatter:    2.7166 ms
+Histogram:  3.2244 ms
+CDF + LUT:  0.0012 ms
+Transform:  4.622 ms
+Gather:     2.7335 ms
+Save:       576.75 ms
+Total:      666.364 ms
+
+Image:      Grayscale images/pexels-fearvi-5440443.jpg (2592 x 3888, 10077696 pixels)
+Output:     output/mpi/pexels-fearvi-5440443_equalized.png
+Processes:  1
+Load:       77.5293 ms
+Scatter:    2.6945 ms
+Histogram:  3.2388 ms
+CDF + LUT:  0.0012 ms
+Transform:  4.6321 ms
+Gather:     2.8172 ms
+Save:       560.768 ms
+Total:      652.28 ms
+
+Image:      Grayscale images/pexels-fearvi-5440443.jpg (2592 x 3888, 10077696 pixels)
+Output:     output/mpi/pexels-fearvi-5440443_equalized.png
+Processes:  1
+Load:       76.685 ms
+Scatter:    2.6694 ms
+Histogram:  3.29 ms
+CDF + LUT:  0.0012 ms
+Transform:  4.657 ms
+Gather:     2.6805 ms
+Save:       580.398 ms
+Total:      671.007 ms
+
+Image:      Grayscale images/pexels-felipe-marco-2956763-4494211.jpg (2813 x 3938, 11077594 pixels)
+Output:     output/mpi/pexels-felipe-marco-2956763-4494211_equalized.png
+Processes:  1
+Load:       80.1176 ms
+Scatter:    2.9302 ms
+Histogram:  4.0835 ms
+CDF + LUT:  0.0026 ms
+Transform:  5.3584 ms
+Gather:     3.327 ms
+Save:       645.98 ms
+Total:      742.537 ms
+
+Image:      Grayscale images/pexels-felipe-marco-2956763-4494211.jpg (2813 x 3938, 11077594 pixels)
+Output:     output/mpi/pexels-felipe-marco-2956763-4494211_equalized.png
+Processes:  1
+Load:       78.3113 ms
+Scatter:    3.1903 ms
+Histogram:  3.2125 ms
+CDF + LUT:  0.0015 ms
+Transform:  5.0987 ms
+Gather:     3.0096 ms
+Save:       637.76 ms
+Total:      731.248 ms
+
+Image:      Grayscale images/pexels-felipe-marco-2956763-4494211.jpg (2813 x 3938, 11077594 pixels)
+Output:     output/mpi/pexels-felipe-marco-2956763-4494211_equalized.png
+Processes:  1
+Load:       78.3503 ms
+Scatter:    3.4034 ms
+Histogram:  3.2867 ms
+CDF + LUT:  0.0014 ms
+Transform:  5.2819 ms
+Gather:     2.956 ms
+Save:       632.987 ms
+Total:      726.948 ms
+
+Image:      Grayscale images/pexels-felipe-marco-2956763-4494211.jpg (2813 x 3938, 11077594 pixels)
+Output:     output/mpi/pexels-felipe-marco-2956763-4494211_equalized.png
+Processes:  1
+Load:       78.3739 ms
+Scatter:    3.4529 ms
+Histogram:  3.6682 ms
+CDF + LUT:  0.0013 ms
+Transform:  5.6532 ms
+Gather:     3.3567 ms
+Save:       662.551 ms
+Total:      757.863 ms
+
+Image:      Grayscale images/pexels-felipe-marco-2956763-4494211.jpg (2813 x 3938, 11077594 pixels)
+Output:     output/mpi/pexels-felipe-marco-2956763-4494211_equalized.png
+Processes:  1
+Load:       75.9702 ms
+Scatter:    2.8871 ms
+Histogram:  3.2418 ms
+CDF + LUT:  0.0015 ms
+Transform:  5.019 ms
+Gather:     2.8995 ms
+Save:       637.942 ms
+Total:      728.701 ms
+
+Image:      Grayscale images/pexels-fidan-nazim-qizi-134456769-12414435.jpg (2309 x 3464, 7998376 pixels)
+Output:     output/mpi/pexels-fidan-nazim-qizi-134456769-12414435_equalized.png
+Processes:  1
+Load:       48.1505 ms
+Scatter:    2.1196 ms
+Histogram:  3.3283 ms
+CDF + LUT:  0.0014 ms
+Transform:  3.5866 ms
+Gather:     1.9368 ms
+Save:       358.457 ms
+Total:      418.087 ms
+
+Image:      Grayscale images/pexels-fidan-nazim-qizi-134456769-12414435.jpg (2309 x 3464, 7998376 pixels)
+Output:     output/mpi/pexels-fidan-nazim-qizi-134456769-12414435_equalized.png
+Processes:  1
+Load:       47.645 ms
+Scatter:    2.3855 ms
+Histogram:  3.2862 ms
+CDF + LUT:  0.0012 ms
+Transform:  3.7347 ms
+Gather:     2.0323 ms
+Save:       351.317 ms
+Total:      410.879 ms
+
+Image:      Grayscale images/pexels-fidan-nazim-qizi-134456769-12414435.jpg (2309 x 3464, 7998376 pixels)
+Output:     output/mpi/pexels-fidan-nazim-qizi-134456769-12414435_equalized.png
+Processes:  1
+Load:       47.7453 ms
+Scatter:    2.0953 ms
+Histogram:  3.2924 ms
+CDF + LUT:  0.0013 ms
+Transform:  3.6225 ms
+Gather:     1.9836 ms
+Save:       350.163 ms
+Total:      409.38 ms
+
+Image:      Grayscale images/pexels-fidan-nazim-qizi-134456769-12414435.jpg (2309 x 3464, 7998376 pixels)
+Output:     output/mpi/pexels-fidan-nazim-qizi-134456769-12414435_equalized.png
+Processes:  1
+Load:       48.5462 ms
+Scatter:    2.1338 ms
+Histogram:  3.2902 ms
+CDF + LUT:  0.0012 ms
+Transform:  3.675 ms
+Gather:     2.0784 ms
+Save:       347.649 ms
+Total:      407.857 ms
+
+Image:      Grayscale images/pexels-fidan-nazim-qizi-134456769-12414435.jpg (2309 x 3464, 7998376 pixels)
+Output:     output/mpi/pexels-fidan-nazim-qizi-134456769-12414435_equalized.png
+Processes:  1
+Load:       47.3958 ms
+Scatter:    2.0011 ms
+Histogram:  3.2801 ms
+CDF + LUT:  0.0012 ms
+Transform:  3.5672 ms
+Gather:     2.003 ms
+Save:       344.49 ms
+Total:      403.226 ms
+
+Image:      Grayscale images/pexels-ghost-acolyte-250462023-12619457.jpg (4366 x 2890, 12617740 pixels)
+Output:     output/mpi/pexels-ghost-acolyte-250462023-12619457_equalized.png
+Processes:  1
+Load:       70.9006 ms
+Scatter:    3.4068 ms
+Histogram:  5.0214 ms
+CDF + LUT:  0.0012 ms
+Transform:  5.7461 ms
+Gather:     3.8262 ms
+Save:       599.797 ms
+Total:      689.482 ms
+
+Image:      Grayscale images/pexels-ghost-acolyte-250462023-12619457.jpg (4366 x 2890, 12617740 pixels)
+Output:     output/mpi/pexels-ghost-acolyte-250462023-12619457_equalized.png
+Processes:  1
+Load:       72.8732 ms
+Scatter:    3.2935 ms
+Histogram:  5.021 ms
+CDF + LUT:  0.0014 ms
+Transform:  5.8395 ms
+Gather:     3.4367 ms
+Save:       626.952 ms
+Total:      718.188 ms
+
+Image:      Grayscale images/pexels-ghost-acolyte-250462023-12619457.jpg (4366 x 2890, 12617740 pixels)
+Output:     output/mpi/pexels-ghost-acolyte-250462023-12619457_equalized.png
+Processes:  1
+Load:       71.9056 ms
+Scatter:    3.2908 ms
+Histogram:  4.9767 ms
+CDF + LUT:  0.0014 ms
+Transform:  5.8276 ms
+Gather:     3.4401 ms
+Save:       602.255 ms
+Total:      692.485 ms
+
+Image:      Grayscale images/pexels-ghost-acolyte-250462023-12619457.jpg (4366 x 2890, 12617740 pixels)
+Output:     output/mpi/pexels-ghost-acolyte-250462023-12619457_equalized.png
+Processes:  1
+Load:       71.273 ms
+Scatter:    3.2954 ms
+Histogram:  5.0266 ms
+CDF + LUT:  0.0012 ms
+Transform:  5.8051 ms
+Gather:     3.6351 ms
+Save:       599.42 ms
+Total:      689.274 ms
+
+Image:      Grayscale images/pexels-ghost-acolyte-250462023-12619457.jpg (4366 x 2890, 12617740 pixels)
+Output:     output/mpi/pexels-ghost-acolyte-250462023-12619457_equalized.png
+Processes:  1
+Load:       71.96 ms
+Scatter:    3.3074 ms
+Histogram:  4.9937 ms
+CDF + LUT:  0.0014 ms
+Transform:  5.7402 ms
+Gather:     3.3043 ms
+Save:       613.316 ms
+Total:      703.44 ms
+
+Image:      Grayscale images/pexels-hannah-smid-177728-1624630.jpg (3456 x 5184, 17915904 pixels)
+Output:     output/mpi/pexels-hannah-smid-177728-1624630_equalized.png
+Processes:  1
+Load:       89.0687 ms
+Scatter:    4.8204 ms
+Histogram:  8.6566 ms
+CDF + LUT:  0.0014 ms
+Transform:  8.1988 ms
+Gather:     4.7312 ms
+Save:       831.172 ms
+Total:      947.74 ms
+
+Image:      Grayscale images/pexels-hannah-smid-177728-1624630.jpg (3456 x 5184, 17915904 pixels)
+Output:     output/mpi/pexels-hannah-smid-177728-1624630_equalized.png
+Processes:  1
+Load:       89.4744 ms
+Scatter:    4.7771 ms
+Histogram:  8.634 ms
+CDF + LUT:  0.0012 ms
+Transform:  8.1318 ms
+Gather:     4.864 ms
+Save:       826.584 ms
+Total:      943.532 ms
+
+Image:      Grayscale images/pexels-hannah-smid-177728-1624630.jpg (3456 x 5184, 17915904 pixels)
+Output:     output/mpi/pexels-hannah-smid-177728-1624630_equalized.png
+Processes:  1
+Load:       96.8624 ms
+Scatter:    5.3084 ms
+Histogram:  9.4086 ms
+CDF + LUT:  0.0013 ms
+Transform:  9.6693 ms
+Gather:     6.214 ms
+Save:       840.098 ms
+Total:      968.708 ms
+
+Image:      Grayscale images/pexels-hannah-smid-177728-1624630.jpg (3456 x 5184, 17915904 pixels)
+Output:     output/mpi/pexels-hannah-smid-177728-1624630_equalized.png
+Processes:  1
+Load:       90.2429 ms
+Scatter:    5.5492 ms
+Histogram:  9.4349 ms
+CDF + LUT:  0.0014 ms
+Transform:  8.8555 ms
+Gather:     5.0458 ms
+Save:       848.073 ms
+Total:      968.266 ms
+
+Image:      Grayscale images/pexels-hannah-smid-177728-1624630.jpg (3456 x 5184, 17915904 pixels)
+Output:     output/mpi/pexels-hannah-smid-177728-1624630_equalized.png
+Processes:  1
+Load:       91.4267 ms
+Scatter:    6.3639 ms
+Histogram:  8.9986 ms
+CDF + LUT:  0.0014 ms
+Transform:  8.2655 ms
+Gather:     5.2334 ms
+Save:       857.917 ms
+Total:      979.255 ms
+
+Image:      Grayscale images/pexels-hatice-baran-153179658-13095171.jpg (4160 x 6240, 25958400 pixels)
+Output:     output/mpi/pexels-hatice-baran-153179658-13095171_equalized.png
+Processes:  1
+Load:       132.254 ms
+Scatter:    7.5225 ms
+Histogram:  10.6654 ms
+CDF + LUT:  0.0013 ms
+Transform:  12.6677 ms
+Gather:     8.0057 ms
+Save:       1336.04 ms
+Total:      1508.88 ms
+
+Image:      Grayscale images/pexels-hatice-baran-153179658-13095171.jpg (4160 x 6240, 25958400 pixels)
+Output:     output/mpi/pexels-hatice-baran-153179658-13095171_equalized.png
+Processes:  1
+Load:       137.529 ms
+Scatter:    8.9892 ms
+Histogram:  11.7718 ms
+CDF + LUT:  0.0012 ms
+Transform:  12.9196 ms
+Gather:     10.297 ms
+Save:       1341.14 ms
+Total:      1524.31 ms
+
+Image:      Grayscale images/pexels-hatice-baran-153179658-13095171.jpg (4160 x 6240, 25958400 pixels)
+Output:     output/mpi/pexels-hatice-baran-153179658-13095171_equalized.png
+Processes:  1
+Load:       137.616 ms
+Scatter:    8.29 ms
+Histogram:  11.0868 ms
+CDF + LUT:  0.0014 ms
+Transform:  12.1794 ms
+Gather:     8.6729 ms
+Save:       1325.85 ms
+Total:      1505.22 ms
+
+Image:      Grayscale images/pexels-hatice-baran-153179658-13095171.jpg (4160 x 6240, 25958400 pixels)
+Output:     output/mpi/pexels-hatice-baran-153179658-13095171_equalized.png
+Processes:  1
+Load:       269.714 ms
+Scatter:    17.2525 ms
+Histogram:  44.5795 ms
+CDF + LUT:  0.0023 ms
+Transform:  29.2514 ms
+Gather:     15.2512 ms
+Save:       3406.98 ms
+Total:      3786.2 ms
+
+Image:      Grayscale images/pexels-hatice-baran-153179658-13095171.jpg (4160 x 6240, 25958400 pixels)
+Output:     output/mpi/pexels-hatice-baran-153179658-13095171_equalized.png
+Processes:  1
+Load:       271.209 ms
+Scatter:    15.8089 ms
+Histogram:  33.7231 ms
+CDF + LUT:  0.0022 ms
+Transform:  34.3756 ms
+Gather:     17.359 ms
+Save:       3158.77 ms
+Total:      3536.04 ms
+
+Image:      Grayscale images/pexels-hatice-sahi-n-53441617-7862087.jpg (3456 x 5184, 17915904 pixels)
+Output:     output/mpi/pexels-hatice-sahi-n-53441617-7862087_equalized.png
+Processes:  1
+Load:       689.456 ms
+Scatter:    31.3541 ms
+Histogram:  43.8645 ms
+CDF + LUT:  0.0026 ms
+Transform:  67.45 ms
+Gather:     15.7357 ms
+Save:       5126.35 ms
+Total:      5978.98 ms
+
+Image:      Grayscale images/pexels-hatice-sahi-n-53441617-7862087.jpg (3456 x 5184, 17915904 pixels)
+Output:     output/mpi/pexels-hatice-sahi-n-53441617-7862087_equalized.png
+Processes:  1
+Load:       242.888 ms
+Scatter:    9.7675 ms
+Histogram:  19.6132 ms
+CDF + LUT:  0.0026 ms
+Transform:  24.7197 ms
+Gather:     10.4565 ms
+Save:       2080.63 ms
+Total:      2389.91 ms
+
+Image:      Grayscale images/pexels-hatice-sahi-n-53441617-7862087.jpg (3456 x 5184, 17915904 pixels)
+Output:     output/mpi/pexels-hatice-sahi-n-53441617-7862087_equalized.png
+Processes:  1
+Load:       97.0973 ms
+Scatter:    5.1161 ms
+Histogram:  7.9181 ms
+CDF + LUT:  0.0013 ms
+Transform:  8.4236 ms
+Gather:     4.9551 ms
+Save:       891.949 ms
+Total:      1016.52 ms
+
+Image:      Grayscale images/pexels-hatice-sahi-n-53441617-7862087.jpg (3456 x 5184, 17915904 pixels)
+Output:     output/mpi/pexels-hatice-sahi-n-53441617-7862087_equalized.png
+Processes:  1
+Load:       258.841 ms
+Scatter:    11.9695 ms
+Histogram:  23.4963 ms
+CDF + LUT:  0.0016 ms
+Transform:  19.7147 ms
+Gather:     11.2359 ms
+Save:       2151.05 ms
+Total:      2479.11 ms
+
+Image:      Grayscale images/pexels-hatice-sahi-n-53441617-7862087.jpg (3456 x 5184, 17915904 pixels)
+Output:     output/mpi/pexels-hatice-sahi-n-53441617-7862087_equalized.png
+Processes:  1
+Load:       238.393 ms
+Scatter:    8.2267 ms
+Histogram:  28.1648 ms
+CDF + LUT:  0.0024 ms
+Transform:  23.1376 ms
+Gather:     9.6245 ms
+Save:       2144.27 ms
+Total:      2455.39 ms
+
+Image:      Grayscale images/pexels-hilmi-banna-1186171-2256845.jpg (5027 x 3350, 16840450 pixels)
+Output:     output/mpi/pexels-hilmi-banna-1186171-2256845_equalized.png
+Processes:  1
+Load:       191.337 ms
+Scatter:    11.1018 ms
+Histogram:  26.0498 ms
+CDF + LUT:  0.0021 ms
+Transform:  18.9804 ms
+Gather:     14.1197 ms
+Save:       1312.45 ms
+Total:      1577.26 ms
+
+Image:      Grayscale images/pexels-hilmi-banna-1186171-2256845.jpg (5027 x 3350, 16840450 pixels)
+Output:     output/mpi/pexels-hilmi-banna-1186171-2256845_equalized.png
+Processes:  1
+Load:       207.376 ms
+Scatter:    10.654 ms
+Histogram:  32.475 ms
+CDF + LUT:  0.0026 ms
+Transform:  21.9842 ms
+Gather:     10.4661 ms
+Save:       1230.71 ms
+Total:      1516.8 ms
+
+Image:      Grayscale images/pexels-hilmi-banna-1186171-2256845.jpg (5027 x 3350, 16840450 pixels)
+Output:     output/mpi/pexels-hilmi-banna-1186171-2256845_equalized.png
+Processes:  1
+Load:       207.671 ms
+Scatter:    13.0413 ms
+Histogram:  20.742 ms
+CDF + LUT:  0.0018 ms
+Transform:  20.0339 ms
+Gather:     14.2473 ms
+Save:       1146.86 ms
+Total:      1426.89 ms
+
+Image:      Grayscale images/pexels-hilmi-banna-1186171-2256845.jpg (5027 x 3350, 16840450 pixels)
+Output:     output/mpi/pexels-hilmi-banna-1186171-2256845_equalized.png
+Processes:  1
+Load:       185.341 ms
+Scatter:    9.2806 ms
+Histogram:  26.0435 ms
+CDF + LUT:  0.0022 ms
+Transform:  25.0275 ms
+Gather:     10.6787 ms
+Save:       1185.43 ms
+Total:      1444.91 ms
+
+Image:      Grayscale images/pexels-hilmi-banna-1186171-2256845.jpg (5027 x 3350, 16840450 pixels)
+Output:     output/mpi/pexels-hilmi-banna-1186171-2256845_equalized.png
+Processes:  1
+Load:       158.043 ms
+Scatter:    9.4397 ms
+Histogram:  38.0449 ms
+CDF + LUT:  0.0028 ms
+Transform:  37.4512 ms
+Gather:     10.6678 ms
+Save:       1164.6 ms
+Total:      1421.33 ms
+
+Image:      Grayscale images/pexels-imadclicks-14505024.jpg (8192 x 5461, 44736512 pixels)
+Output:     output/mpi/pexels-imadclicks-14505024_equalized.png
+Processes:  1
+Load:       526.812 ms
+Scatter:    21.2828 ms
+Histogram:  71.6193 ms
+CDF + LUT:  0.0023 ms
+Transform:  53.7859 ms
+Gather:     30.4381 ms
+Save:       3776.41 ms
+Total:      4488.61 ms
+
+Image:      Grayscale images/pexels-imadclicks-14505024.jpg (8192 x 5461, 44736512 pixels)
+Output:     output/mpi/pexels-imadclicks-14505024_equalized.png
+Processes:  1
+Load:       426.044 ms
+Scatter:    31.2955 ms
+Histogram:  65.167 ms
+CDF + LUT:  0.0025 ms
+Transform:  63.8254 ms
+Gather:     36.0231 ms
+Save:       9372.11 ms
+Total:      9999.28 ms
+
+Image:      Grayscale images/pexels-imadclicks-14505024.jpg (8192 x 5461, 44736512 pixels)
+Output:     output/mpi/pexels-imadclicks-14505024_equalized.png
+Processes:  1
+Load:       446.302 ms
+Scatter:    24.5478 ms
+Histogram:  61.4633 ms
+CDF + LUT:  0.0016 ms
+Transform:  51.5955 ms
+Gather:     23.6417 ms
+Save:       3649.77 ms
+Total:      4264.19 ms
+
+Image:      Grayscale images/pexels-imadclicks-14505024.jpg (8192 x 5461, 44736512 pixels)
+Output:     output/mpi/pexels-imadclicks-14505024_equalized.png
+Processes:  1
+Load:       608.899 ms
+Scatter:    28.9988 ms
+Histogram:  81.7806 ms
+CDF + LUT:  0.0014 ms
+Transform:  57.1451 ms
+Gather:     26.5303 ms
+Save:       3695.04 ms
+Total:      4505.61 ms
+
+Image:      Grayscale images/pexels-imadclicks-14505024.jpg (8192 x 5461, 44736512 pixels)
+Output:     output/mpi/pexels-imadclicks-14505024_equalized.png
+Processes:  1
+Load:       626.636 ms
+Scatter:    23.8189 ms
+Histogram:  73.9789 ms
+CDF + LUT:  0.0022 ms
+Transform:  63.6412 ms
+Gather:     31.6202 ms
+Save:       3704.34 ms
+Total:      4530.1 ms
+
+Image:      Grayscale images/pexels-irishheartphoto-12194925.jpg (7360 x 4912, 36152320 pixels)
+Output:     output/mpi/pexels-irishheartphoto-12194925_equalized.png
+Processes:  1
+Load:       618.908 ms
+Scatter:    12.1056 ms
+Histogram:  12.7589 ms
+CDF + LUT:  0.0013 ms
+Transform:  21.7063 ms
+Gather:     12.7952 ms
+Save:       4621.78 ms
+Total:      5302.26 ms
+
+Image:      Grayscale images/pexels-irishheartphoto-12194925.jpg (7360 x 4912, 36152320 pixels)
+Output:     output/mpi/pexels-irishheartphoto-12194925_equalized.png
+Processes:  1
+Load:       635.694 ms
+Scatter:    20.3657 ms
+Histogram:  45.3201 ms
+CDF + LUT:  0.0023 ms
+Transform:  49.3822 ms
+Gather:     31.2948 ms
+Save:       4999.49 ms
+Total:      5790.77 ms
+
+Image:      Grayscale images/pexels-irishheartphoto-12194925.jpg (7360 x 4912, 36152320 pixels)
+Output:     output/mpi/pexels-irishheartphoto-12194925_equalized.png
+Processes:  1
+Load:       635.557 ms
+Scatter:    20.2716 ms
+Histogram:  39.7805 ms
+CDF + LUT:  0.0021 ms
+Transform:  46.3945 ms
+Gather:     20.6158 ms
+Save:       4732.97 ms
+Total:      5500.5 ms
+
+Image:      Grayscale images/pexels-irishheartphoto-12194925.jpg (7360 x 4912, 36152320 pixels)
+Output:     output/mpi/pexels-irishheartphoto-12194925_equalized.png
+Processes:  1
+Load:       596.414 ms
+Scatter:    31.1419 ms
+Histogram:  43.3048 ms
+CDF + LUT:  0.0025 ms
+Transform:  70.6661 ms
+Gather:     18.7484 ms
+Save:       5011.73 ms
+Total:      5777.36 ms
+
+Image:      Grayscale images/pexels-irishheartphoto-12194925.jpg (7360 x 4912, 36152320 pixels)
+Output:     output/mpi/pexels-irishheartphoto-12194925_equalized.png
+Processes:  1
+Load:       718.241 ms
+Scatter:    26.1913 ms
+Histogram:  43.0769 ms
+CDF + LUT:  0.0016 ms
+Transform:  52.4712 ms
+Gather:     31.4803 ms
+Save:       4785.97 ms
+Total:      5666.84 ms
+
+Image:      Grayscale images/pexels-jcoahgne-7690898.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-jcoahgne-7690898_equalized.png
+Processes:  1
+Load:       291.557 ms
+Scatter:    13.4871 ms
+Histogram:  30.7257 ms
+CDF + LUT:  0.0022 ms
+Transform:  32.3239 ms
+Gather:     17.526 ms
+Save:       2859.46 ms
+Total:      3248.55 ms
+
+Image:      Grayscale images/pexels-jcoahgne-7690898.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-jcoahgne-7690898_equalized.png
+Processes:  1
+Load:       308.832 ms
+Scatter:    16.1868 ms
+Histogram:  32.7051 ms
+CDF + LUT:  0.0026 ms
+Transform:  35.7138 ms
+Gather:     19.1483 ms
+Save:       3006.34 ms
+Total:      3422.44 ms
+
+Image:      Grayscale images/pexels-jcoahgne-7690898.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-jcoahgne-7690898_equalized.png
+Processes:  1
+Load:       265.939 ms
+Scatter:    13.6423 ms
+Histogram:  25.463 ms
+CDF + LUT:  0.0015 ms
+Transform:  27.2518 ms
+Gather:     30.2114 ms
+Save:       3045.91 ms
+Total:      3412.14 ms
+
+Image:      Grayscale images/pexels-jcoahgne-7690898.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-jcoahgne-7690898_equalized.png
+Processes:  1
+Load:       298.765 ms
+Scatter:    16.8716 ms
+Histogram:  32.9748 ms
+CDF + LUT:  0.0023 ms
+Transform:  24.4205 ms
+Gather:     12.4866 ms
+Save:       3121.09 ms
+Total:      3510.28 ms
+
+Image:      Grayscale images/pexels-jcoahgne-7690898.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-jcoahgne-7690898_equalized.png
+Processes:  1
+Load:       312.28 ms
+Scatter:    15.0927 ms
+Histogram:  34.397 ms
+CDF + LUT:  0.0024 ms
+Transform:  51.0873 ms
+Gather:     17.6253 ms
+Save:       3262.22 ms
+Total:      3696.7 ms
+
+Image:      Grayscale images/pexels-juan-carlos-garces-castro-328310836-13824648.jpg (3888 x 2592, 10077696 pixels)
+Output:     output/mpi/pexels-juan-carlos-garces-castro-328310836-13824648_equalized.png
+Processes:  1
+Load:       166.463 ms
+Scatter:    5.3933 ms
+Histogram:  12.2718 ms
+CDF + LUT:  0.0024 ms
+Transform:  14.4795 ms
+Gather:     5.448 ms
+Save:       1460.3 ms
+Total:      1666.06 ms
+
+Image:      Grayscale images/pexels-juan-carlos-garces-castro-328310836-13824648.jpg (3888 x 2592, 10077696 pixels)
+Output:     output/mpi/pexels-juan-carlos-garces-castro-328310836-13824648_equalized.png
+Processes:  1
+Load:       65.9021 ms
+Scatter:    3.8402 ms
+Histogram:  3.8383 ms
+CDF + LUT:  0.0018 ms
+Transform:  5.2643 ms
+Gather:     5.1895 ms
+Save:       602.074 ms
+Total:      688.02 ms
+
+Image:      Grayscale images/pexels-juan-carlos-garces-castro-328310836-13824648.jpg (3888 x 2592, 10077696 pixels)
+Output:     output/mpi/pexels-juan-carlos-garces-castro-328310836-13824648_equalized.png
+Processes:  1
+Load:       129.577 ms
+Scatter:    5.544 ms
+Histogram:  8.4331 ms
+CDF + LUT:  0.0018 ms
+Transform:  11.607 ms
+Gather:     4.882 ms
+Save:       1371.26 ms
+Total:      1533.42 ms
+
+Image:      Grayscale images/pexels-juan-carlos-garces-castro-328310836-13824648.jpg (3888 x 2592, 10077696 pixels)
+Output:     output/mpi/pexels-juan-carlos-garces-castro-328310836-13824648_equalized.png
+Processes:  1
+Load:       57.5239 ms
+Scatter:    2.8047 ms
+Histogram:  3.635 ms
+CDF + LUT:  0.0012 ms
+Transform:  4.8447 ms
+Gather:     3.0265 ms
+Save:       609.817 ms
+Total:      682.257 ms
+
+Image:      Grayscale images/pexels-juan-carlos-garces-castro-328310836-13824648.jpg (3888 x 2592, 10077696 pixels)
+Output:     output/mpi/pexels-juan-carlos-garces-castro-328310836-13824648_equalized.png
+Processes:  1
+Load:       123.605 ms
+Scatter:    5.9596 ms
+Histogram:  12.3324 ms
+CDF + LUT:  0.0015 ms
+Transform:  22.6275 ms
+Gather:     6.6524 ms
+Save:       1378.41 ms
+Total:      1551.03 ms
+
+Image:      Grayscale images/pexels-kaplanart-10836835.jpg (5397 x 3597, 19413009 pixels)
+Output:     output/mpi/pexels-kaplanart-10836835_equalized.png
+Processes:  1
+Load:       229.274 ms
+Scatter:    9.2716 ms
+Histogram:  27.5933 ms
+CDF + LUT:  0.0024 ms
+Transform:  26.6279 ms
+Gather:     11.2362 ms
+Save:       2249.48 ms
+Total:      2556.58 ms
+
+Image:      Grayscale images/pexels-kaplanart-10836835.jpg (5397 x 3597, 19413009 pixels)
+Output:     output/mpi/pexels-kaplanart-10836835_equalized.png
+Processes:  1
+Load:       269.597 ms
+Scatter:    13.3196 ms
+Histogram:  43.1805 ms
+CDF + LUT:  0.0022 ms
+Transform:  29.1942 ms
+Gather:     11.5572 ms
+Save:       2331.47 ms
+Total:      2701.79 ms
+
+Image:      Grayscale images/pexels-kaplanart-10836835.jpg (5397 x 3597, 19413009 pixels)
+Output:     output/mpi/pexels-kaplanart-10836835_equalized.png
+Processes:  1
+Load:       265.541 ms
+Scatter:    11.9192 ms
+Histogram:  27.9426 ms
+CDF + LUT:  0.0016 ms
+Transform:  22.7688 ms
+Gather:     12.6251 ms
+Save:       2508.31 ms
+Total:      2852.09 ms
+
+Image:      Grayscale images/pexels-kaplanart-10836835.jpg (5397 x 3597, 19413009 pixels)
+Output:     output/mpi/pexels-kaplanart-10836835_equalized.png
+Processes:  1
+Load:       278.111 ms
+Scatter:    11.9219 ms
+Histogram:  26.9621 ms
+CDF + LUT:  0.0014 ms
+Transform:  21.9522 ms
+Gather:     11.2694 ms
+Save:       2356.13 ms
+Total:      2709.15 ms
+
+Image:      Grayscale images/pexels-kaplanart-10836835.jpg (5397 x 3597, 19413009 pixels)
+Output:     output/mpi/pexels-kaplanart-10836835_equalized.png
+Processes:  1
+Load:       263.429 ms
+Scatter:    12.944 ms
+Histogram:  34.7409 ms
+CDF + LUT:  0.0023 ms
+Transform:  30.7634 ms
+Gather:     13.4884 ms
+Save:       2429.3 ms
+Total:      2787.95 ms
+
+Image:      Grayscale images/pexels-kirandeepsingh-11695106.jpg (4672 x 2960, 13829120 pixels)
+Output:     output/mpi/pexels-kirandeepsingh-11695106_equalized.png
+Processes:  1
+Load:       76.4641 ms
+Scatter:    4.3081 ms
+Histogram:  6.0191 ms
+CDF + LUT:  0.0015 ms
+Transform:  6.7916 ms
+Gather:     4.1688 ms
+Save:       609.94 ms
+Total:      708.537 ms
+
+Image:      Grayscale images/pexels-kirandeepsingh-11695106.jpg (4672 x 2960, 13829120 pixels)
+Output:     output/mpi/pexels-kirandeepsingh-11695106_equalized.png
+Processes:  1
+Load:       73.8927 ms
+Scatter:    3.8019 ms
+Histogram:  6.3871 ms
+CDF + LUT:  0.0015 ms
+Transform:  6.6205 ms
+Gather:     3.7406 ms
+Save:       627.903 ms
+Total:      723.203 ms
+
+Image:      Grayscale images/pexels-kirandeepsingh-11695106.jpg (4672 x 2960, 13829120 pixels)
+Output:     output/mpi/pexels-kirandeepsingh-11695106_equalized.png
+Processes:  1
+Load:       72.1602 ms
+Scatter:    3.6583 ms
+Histogram:  5.8835 ms
+CDF + LUT:  0.0014 ms
+Transform:  6.4667 ms
+Gather:     3.7419 ms
+Save:       613.63 ms
+Total:      706.414 ms
+
+Image:      Grayscale images/pexels-kirandeepsingh-11695106.jpg (4672 x 2960, 13829120 pixels)
+Output:     output/mpi/pexels-kirandeepsingh-11695106_equalized.png
+Processes:  1
+Load:       74.7095 ms
+Scatter:    3.764 ms
+Histogram:  5.8465 ms
+CDF + LUT:  0.0015 ms
+Transform:  6.6674 ms
+Gather:     4.0397 ms
+Save:       631.762 ms
+Total:      727.664 ms
+
+Image:      Grayscale images/pexels-kirandeepsingh-11695106.jpg (4672 x 2960, 13829120 pixels)
+Output:     output/mpi/pexels-kirandeepsingh-11695106_equalized.png
+Processes:  1
+Load:       72.8137 ms
+Scatter:    3.7001 ms
+Histogram:  5.6704 ms
+CDF + LUT:  0.0012 ms
+Transform:  6.2991 ms
+Gather:     3.5641 ms
+Save:       622.783 ms
+Total:      715.657 ms
+
+Image:      Grayscale images/pexels-kodolov-12295162.jpg (3952 x 5236, 20692672 pixels)
+Output:     output/mpi/pexels-kodolov-12295162_equalized.png
+Processes:  1
+Load:       271.607 ms
+Scatter:    6.0348 ms
+Histogram:  5.5339 ms
+CDF + LUT:  0.0013 ms
+Transform:  10.0926 ms
+Gather:     6.023 ms
+Save:       1194.86 ms
+Total:      1495.37 ms
+
+Image:      Grayscale images/pexels-kodolov-12295162.jpg (3952 x 5236, 20692672 pixels)
+Output:     output/mpi/pexels-kodolov-12295162_equalized.png
+Processes:  1
+Load:       266.801 ms
+Scatter:    5.8414 ms
+Histogram:  6.341 ms
+CDF + LUT:  0.0012 ms
+Transform:  10.8471 ms
+Gather:     6.0233 ms
+Save:       1180.75 ms
+Total:      1477.93 ms
+
+Image:      Grayscale images/pexels-kodolov-12295162.jpg (3952 x 5236, 20692672 pixels)
+Output:     output/mpi/pexels-kodolov-12295162_equalized.png
+Processes:  1
+Load:       268.099 ms
+Scatter:    5.973 ms
+Histogram:  6.8008 ms
+CDF + LUT:  0.0012 ms
+Transform:  10.3944 ms
+Gather:     6.1722 ms
+Save:       1191.08 ms
+Total:      1489.82 ms
+
+Image:      Grayscale images/pexels-kodolov-12295162.jpg (3952 x 5236, 20692672 pixels)
+Output:     output/mpi/pexels-kodolov-12295162_equalized.png
+Processes:  1
+Load:       271.33 ms
+Scatter:    5.9736 ms
+Histogram:  5.6181 ms
+CDF + LUT:  0.0013 ms
+Transform:  10.2838 ms
+Gather:     6.4413 ms
+Save:       1196.72 ms
+Total:      1497.62 ms
+
+Image:      Grayscale images/pexels-kodolov-12295162.jpg (3952 x 5236, 20692672 pixels)
+Output:     output/mpi/pexels-kodolov-12295162_equalized.png
+Processes:  1
+Load:       270.747 ms
+Scatter:    6.3181 ms
+Histogram:  5.6659 ms
+CDF + LUT:  0.0013 ms
+Transform:  9.6388 ms
+Gather:     5.5193 ms
+Save:       1236 ms
+Total:      1535.06 ms
+
+Image:      Grayscale images/pexels-konat-umut-budak-765467672-18830759.jpg (3297 x 4268, 14071596 pixels)
+Output:     output/mpi/pexels-konat-umut-budak-765467672-18830759_equalized.png
+Processes:  1
+Load:       65.983 ms
+Scatter:    3.8071 ms
+Histogram:  8.6907 ms
+CDF + LUT:  0.0014 ms
+Transform:  6.6479 ms
+Gather:     4.7058 ms
+Save:       327.04 ms
+Total:      417.695 ms
+
+Image:      Grayscale images/pexels-konat-umut-budak-765467672-18830759.jpg (3297 x 4268, 14071596 pixels)
+Output:     output/mpi/pexels-konat-umut-budak-765467672-18830759_equalized.png
+Processes:  1
+Load:       76.6644 ms
+Scatter:    4.6166 ms
+Histogram:  8.8012 ms
+CDF + LUT:  0.0012 ms
+Transform:  7.4958 ms
+Gather:     5.2506 ms
+Save:       324.004 ms
+Total:      428.717 ms
+
+Image:      Grayscale images/pexels-konat-umut-budak-765467672-18830759.jpg (3297 x 4268, 14071596 pixels)
+Output:     output/mpi/pexels-konat-umut-budak-765467672-18830759_equalized.png
+Processes:  1
+Load:       68.8434 ms
+Scatter:    4.4709 ms
+Histogram:  8.9527 ms
+CDF + LUT:  0.0012 ms
+Transform:  7.3675 ms
+Gather:     4.9539 ms
+Save:       326.205 ms
+Total:      422.839 ms
+
+Image:      Grayscale images/pexels-konat-umut-budak-765467672-18830759.jpg (3297 x 4268, 14071596 pixels)
+Output:     output/mpi/pexels-konat-umut-budak-765467672-18830759_equalized.png
+Processes:  1
+Load:       67.5294 ms
+Scatter:    4.7542 ms
+Histogram:  8.8346 ms
+CDF + LUT:  0.0012 ms
+Transform:  6.5564 ms
+Gather:     3.9933 ms
+Save:       327.561 ms
+Total:      420.058 ms
+
+Image:      Grayscale images/pexels-konat-umut-budak-765467672-18830759.jpg (3297 x 4268, 14071596 pixels)
+Output:     output/mpi/pexels-konat-umut-budak-765467672-18830759_equalized.png
+Processes:  1
+Load:       64.2618 ms
+Scatter:    3.817 ms
+Histogram:  8.6483 ms
+CDF + LUT:  0.0015 ms
+Transform:  6.8996 ms
+Gather:     3.7632 ms
+Save:       325.94 ms
+Total:      414.167 ms
+
+Image:      Grayscale images/pexels-ksenia-moskina-77751501-8652591.jpg (4160 x 6240, 25958400 pixels)
+Output:     output/mpi/pexels-ksenia-moskina-77751501-8652591_equalized.png
+Processes:  1
+Load:       162.406 ms
+Scatter:    8.0079 ms
+Histogram:  8.953 ms
+CDF + LUT:  0.0011 ms
+Transform:  13.8174 ms
+Gather:     9.3928 ms
+Save:       1505.19 ms
+Total:      1709.62 ms
+
+Image:      Grayscale images/pexels-ksenia-moskina-77751501-8652591.jpg (4160 x 6240, 25958400 pixels)
+Output:     output/mpi/pexels-ksenia-moskina-77751501-8652591_equalized.png
+Processes:  1
+Load:       155.528 ms
+Scatter:    7.8884 ms
+Histogram:  9.539 ms
+CDF + LUT:  0.0016 ms
+Transform:  12.1648 ms
+Gather:     7.1855 ms
+Save:       1482.55 ms
+Total:      1676.34 ms
+
+Image:      Grayscale images/pexels-ksenia-moskina-77751501-8652591.jpg (4160 x 6240, 25958400 pixels)
+Output:     output/mpi/pexels-ksenia-moskina-77751501-8652591_equalized.png
+Processes:  1
+Load:       155.147 ms
+Scatter:    8.6741 ms
+Histogram:  8.4959 ms
+CDF + LUT:  0.0012 ms
+Transform:  12.2746 ms
+Gather:     7.2385 ms
+Save:       1457.46 ms
+Total:      1650.79 ms
+
+Image:      Grayscale images/pexels-ksenia-moskina-77751501-8652591.jpg (4160 x 6240, 25958400 pixels)
+Output:     output/mpi/pexels-ksenia-moskina-77751501-8652591_equalized.png
+Processes:  1
+Load:       165.392 ms
+Scatter:    7.3061 ms
+Histogram:  8.3761 ms
+CDF + LUT:  0.0012 ms
+Transform:  14.0683 ms
+Gather:     9.614 ms
+Save:       1468.35 ms
+Total:      1675.79 ms
+
+Image:      Grayscale images/pexels-ksenia-moskina-77751501-8652591.jpg (4160 x 6240, 25958400 pixels)
+Output:     output/mpi/pexels-ksenia-moskina-77751501-8652591_equalized.png
+Processes:  1
+Load:       162.316 ms
+Scatter:    7.269 ms
+Histogram:  8.4926 ms
+CDF + LUT:  0.0013 ms
+Transform:  11.8425 ms
+Gather:     7.6996 ms
+Save:       1464.15 ms
+Total:      1663.23 ms
+
+Image:      Grayscale images/pexels-magda-ehlers-pexels-2602539.jpg (5472 x 3648, 19961856 pixels)
+Output:     output/mpi/pexels-magda-ehlers-pexels-2602539_equalized.png
+Processes:  1
+Load:       183.811 ms
+Scatter:    5.7675 ms
+Histogram:  5.549 ms
+CDF + LUT:  0.0012 ms
+Transform:  10.8928 ms
+Gather:     7.005 ms
+Save:       1139.99 ms
+Total:      1355.03 ms
+
+Image:      Grayscale images/pexels-magda-ehlers-pexels-2602539.jpg (5472 x 3648, 19961856 pixels)
+Output:     output/mpi/pexels-magda-ehlers-pexels-2602539_equalized.png
+Processes:  1
+Load:       179.257 ms
+Scatter:    5.4627 ms
+Histogram:  5.6957 ms
+CDF + LUT:  0.0013 ms
+Transform:  9.5951 ms
+Gather:     5.4972 ms
+Save:       1147.47 ms
+Total:      1354.42 ms
+
+Image:      Grayscale images/pexels-magda-ehlers-pexels-2602539.jpg (5472 x 3648, 19961856 pixels)
+Output:     output/mpi/pexels-magda-ehlers-pexels-2602539_equalized.png
+Processes:  1
+Load:       182.506 ms
+Scatter:    5.4503 ms
+Histogram:  6.3071 ms
+CDF + LUT:  0.0012 ms
+Transform:  9.6517 ms
+Gather:     5.4228 ms
+Save:       1142.29 ms
+Total:      1352.78 ms
+
+Image:      Grayscale images/pexels-magda-ehlers-pexels-2602539.jpg (5472 x 3648, 19961856 pixels)
+Output:     output/mpi/pexels-magda-ehlers-pexels-2602539_equalized.png
+Processes:  1
+Load:       182.841 ms
+Scatter:    5.4907 ms
+Histogram:  5.5415 ms
+CDF + LUT:  0.0015 ms
+Transform:  9.3078 ms
+Gather:     5.2923 ms
+Save:       1140.85 ms
+Total:      1350.54 ms
+
+Image:      Grayscale images/pexels-magda-ehlers-pexels-2602539.jpg (5472 x 3648, 19961856 pixels)
+Output:     output/mpi/pexels-magda-ehlers-pexels-2602539_equalized.png
+Processes:  1
+Load:       180.714 ms
+Scatter:    5.7543 ms
+Histogram:  5.5982 ms
+CDF + LUT:  0.0014 ms
+Transform:  9.2131 ms
+Gather:     5.9811 ms
+Save:       1143.17 ms
+Total:      1351.96 ms
+
+Image:      Grayscale images/pexels-marton-novak-81427533-13392526.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-marton-novak-81427533-13392526_equalized.png
+Processes:  1
+Load:       193.473 ms
+Scatter:    6.3913 ms
+Histogram:  9.6734 ms
+CDF + LUT:  0.0012 ms
+Transform:  11.305 ms
+Gather:     6.4726 ms
+Save:       1320 ms
+Total:      1548.76 ms
+
+Image:      Grayscale images/pexels-marton-novak-81427533-13392526.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-marton-novak-81427533-13392526_equalized.png
+Processes:  1
+Load:       192.134 ms
+Scatter:    6.814 ms
+Histogram:  8.2323 ms
+CDF + LUT:  0.0014 ms
+Transform:  10.9893 ms
+Gather:     6.6807 ms
+Save:       1300.19 ms
+Total:      1526.43 ms
+
+Image:      Grayscale images/pexels-marton-novak-81427533-13392526.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-marton-novak-81427533-13392526_equalized.png
+Processes:  1
+Load:       193.961 ms
+Scatter:    6.7484 ms
+Histogram:  8.2007 ms
+CDF + LUT:  0.0012 ms
+Transform:  11.2324 ms
+Gather:     7.1235 ms
+Save:       1375 ms
+Total:      1603.68 ms
+
+Image:      Grayscale images/pexels-marton-novak-81427533-13392526.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-marton-novak-81427533-13392526_equalized.png
+Processes:  1
+Load:       196.165 ms
+Scatter:    6.4883 ms
+Histogram:  8.4894 ms
+CDF + LUT:  0.0014 ms
+Transform:  11.2441 ms
+Gather:     6.6008 ms
+Save:       1347.97 ms
+Total:      1578.49 ms
+
+Image:      Grayscale images/pexels-marton-novak-81427533-13392526.jpg (4000 x 6000, 24000000 pixels)
+Output:     output/mpi/pexels-marton-novak-81427533-13392526_equalized.png
+Processes:  1
+Load:       198.015 ms
+Scatter:    6.9434 ms
+Histogram:  8.4713 ms
+CDF + LUT:  0.0009 ms
+Transform:  10.968 ms
+Gather:     6.5924 ms
+Save:       1325.76 ms
+Total:      1558.25 ms
+
+Image:      Grayscale images/pexels-maxim-gorodnev-3003266-17313842.jpg (2086 x 3128, 6525008 pixels)
+Output:     output/mpi/pexels-maxim-gorodnev-3003266-17313842_equalized.png
+Processes:  1
+Load:       32.3005 ms
+Scatter:    1.8351 ms
+Histogram:  6.1215 ms
+CDF + LUT:  0.0017 ms
+Transform:  3.7618 ms
+Gather:     1.6772 ms
+Save:       231.569 ms
+Total:      278.154 ms
+
+Image:      Grayscale images/pexels-maxim-gorodnev-3003266-17313842.jpg (2086 x 3128, 6525008 pixels)
+Output:     output/mpi/pexels-maxim-gorodnev-3003266-17313842_equalized.png
+Processes:  1
+Load:       36.1134 ms
+Scatter:    2.5054 ms
+Histogram:  7.7173 ms
+CDF + LUT:  0.0019 ms
+Transform:  4.8247 ms
+Gather:     2.8638 ms
+Save:       242.626 ms
+Total:      297.43 ms
+
+Image:      Grayscale images/pexels-maxim-gorodnev-3003266-17313842.jpg (2086 x 3128, 6525008 pixels)
+Output:     output/mpi/pexels-maxim-gorodnev-3003266-17313842_equalized.png
+Processes:  1
+Load:       39.862 ms
+Scatter:    1.904 ms
+Histogram:  6.0448 ms
+CDF + LUT:  0.0013 ms
+Transform:  3.7426 ms
+Gather:     3.6094 ms
+Save:       210.768 ms
+Total:      266.78 ms
+
+Image:      Grayscale images/pexels-maxim-gorodnev-3003266-17313842.jpg (2086 x 3128, 6525008 pixels)
+Output:     output/mpi/pexels-maxim-gorodnev-3003266-17313842_equalized.png
+Processes:  1
+Load:       40.8836 ms
+Scatter:    2.0866 ms
+Histogram:  7.4887 ms
+CDF + LUT:  0.0014 ms
+Transform:  5.3464 ms
+Gather:     3.4744 ms
+Save:       242.788 ms
+Total:      302.745 ms
+
+Image:      Grayscale images/pexels-maxim-gorodnev-3003266-17313842.jpg (2086 x 3128, 6525008 pixels)
+Output:     output/mpi/pexels-maxim-gorodnev-3003266-17313842_equalized.png
+Processes:  1
+Load:       47.2246 ms
+Scatter:    3.5093 ms
+Histogram:  8.4575 ms
+CDF + LUT:  0.0017 ms
+Transform:  6.3745 ms
+Gather:     3.794 ms
+Save:       272.221 ms
+Total:      342.962 ms
+
+Image:      Grayscale images/pexels-mikebirdy-7030980.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-mikebirdy-7030980_equalized.png
+Processes:  1
+Load:       308.276 ms
+Scatter:    7.0207 ms
+Histogram:  7.1256 ms
+CDF + LUT:  0.0013 ms
+Transform:  12.2567 ms
+Gather:     9.1956 ms
+Save:       1539.47 ms
+Total:      1885.12 ms
+
+Image:      Grayscale images/pexels-mikebirdy-7030980.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-mikebirdy-7030980_equalized.png
+Processes:  1
+Load:       292.672 ms
+Scatter:    7.7311 ms
+Histogram:  6.9037 ms
+CDF + LUT:  0.0018 ms
+Transform:  13.0148 ms
+Gather:     7.9003 ms
+Save:       1429.57 ms
+Total:      1759.22 ms
+
+Image:      Grayscale images/pexels-mikebirdy-7030980.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-mikebirdy-7030980_equalized.png
+Processes:  1
+Load:       293.768 ms
+Scatter:    7.325 ms
+Histogram:  8.4132 ms
+CDF + LUT:  0.0012 ms
+Transform:  11.7385 ms
+Gather:     7.1659 ms
+Save:       1375.76 ms
+Total:      1705.62 ms
+
+Image:      Grayscale images/pexels-mikebirdy-7030980.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-mikebirdy-7030980_equalized.png
+Processes:  1
+Load:       480.066 ms
+Scatter:    8.3068 ms
+Histogram:  10.6567 ms
+CDF + LUT:  0.002 ms
+Transform:  19.8156 ms
+Gather:     8.6217 ms
+Save:       2189.83 ms
+Total:      2719.56 ms
+
+Image:      Grayscale images/pexels-mikebirdy-7030980.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-mikebirdy-7030980_equalized.png
+Processes:  1
+Load:       402.668 ms
+Scatter:    10.6019 ms
+Histogram:  13.7066 ms
+CDF + LUT:  0.0015 ms
+Transform:  22.5683 ms
+Gather:     10.3609 ms
+Save:       2074.95 ms
+Total:      2537.3 ms
+
+Image:      Grayscale images/pexels-miraclekilly-199436491-11764503.jpg (3708 x 5554, 20594232 pixels)
+Output:     output/mpi/pexels-miraclekilly-199436491-11764503_equalized.png
+Processes:  1
+Load:       192.028 ms
+Scatter:    5.9333 ms
+Histogram:  9.0091 ms
+CDF + LUT:  0.0015 ms
+Transform:  10.4879 ms
+Gather:     6.0039 ms
+Save:       1816.23 ms
+Total:      2041.58 ms
+
+Image:      Grayscale images/pexels-miraclekilly-199436491-11764503.jpg (3708 x 5554, 20594232 pixels)
+Output:     output/mpi/pexels-miraclekilly-199436491-11764503_equalized.png
+Processes:  1
+Load:       182.115 ms
+Scatter:    5.9557 ms
+Histogram:  9.5511 ms
+CDF + LUT:  0.0013 ms
+Transform:  16.7133 ms
+Gather:     6.8883 ms
+Save:       1704.86 ms
+Total:      1927.72 ms
+
+Image:      Grayscale images/pexels-miraclekilly-199436491-11764503.jpg (3708 x 5554, 20594232 pixels)
+Output:     output/mpi/pexels-miraclekilly-199436491-11764503_equalized.png
+Processes:  1
+Load:       214.328 ms
+Scatter:    6.0115 ms
+Histogram:  7.2088 ms
+CDF + LUT:  0.0013 ms
+Transform:  13.6608 ms
+Gather:     11.9312 ms
+Save:       1388.23 ms
+Total:      1643.73 ms
+
+Image:      Grayscale images/pexels-miraclekilly-199436491-11764503.jpg (3708 x 5554, 20594232 pixels)
+Output:     output/mpi/pexels-miraclekilly-199436491-11764503_equalized.png
+Processes:  1
+Load:       183.232 ms
+Scatter:    7.3471 ms
+Histogram:  13.528 ms
+CDF + LUT:  0.0015 ms
+Transform:  16.7422 ms
+Gather:     8.4662 ms
+Save:       1576.67 ms
+Total:      1807.84 ms
+
+Image:      Grayscale images/pexels-miraclekilly-199436491-11764503.jpg (3708 x 5554, 20594232 pixels)
+Output:     output/mpi/pexels-miraclekilly-199436491-11764503_equalized.png
+Processes:  1
+Load:       137.356 ms
+Scatter:    5.5796 ms
+Histogram:  6.582 ms
+CDF + LUT:  0.0012 ms
+Transform:  9.8518 ms
+Gather:     5.4865 ms
+Save:       1176.12 ms
+Total:      1342.45 ms
+
+Image:      Grayscale images/pexels-olga-petrova-129200401-11232515.jpg (5760 x 3840, 22118400 pixels)
+Output:     output/mpi/pexels-olga-petrova-129200401-11232515_equalized.png
+Processes:  1
+Load:       209.03 ms
+Scatter:    9.1239 ms
+Histogram:  19.5013 ms
+CDF + LUT:  0.0016 ms
+Transform:  21.0181 ms
+Gather:     10.4231 ms
+Save:       1910.9 ms
+Total:      2182.35 ms
+
+Image:      Grayscale images/pexels-olga-petrova-129200401-11232515.jpg (5760 x 3840, 22118400 pixels)
+Output:     output/mpi/pexels-olga-petrova-129200401-11232515_equalized.png
+Processes:  1
+Load:       247.145 ms
+Scatter:    8.5578 ms
+Histogram:  17.6333 ms
+CDF + LUT:  0.0017 ms
+Transform:  22.7178 ms
+Gather:     11.7967 ms
+Save:       1886.76 ms
+Total:      2199.4 ms
+
+Image:      Grayscale images/pexels-olga-petrova-129200401-11232515.jpg (5760 x 3840, 22118400 pixels)
+Output:     output/mpi/pexels-olga-petrova-129200401-11232515_equalized.png
+Processes:  1
+Load:       247.349 ms
+Scatter:    7.3179 ms
+Histogram:  10.6301 ms
+CDF + LUT:  0.0015 ms
+Transform:  13.5122 ms
+Gather:     8.1878 ms
+Save:       1916.69 ms
+Total:      2207.51 ms
+
+Image:      Grayscale images/pexels-olga-petrova-129200401-11232515.jpg (5760 x 3840, 22118400 pixels)
+Output:     output/mpi/pexels-olga-petrova-129200401-11232515_equalized.png
+Processes:  1
+Load:       160.835 ms
+Scatter:    6.4367 ms
+Histogram:  8.2061 ms
+CDF + LUT:  0.0013 ms
+Transform:  10.1442 ms
+Gather:     6.0758 ms
+Save:       1184.02 ms
+Total:      1377.01 ms
+
+Image:      Grayscale images/pexels-olga-petrova-129200401-11232515.jpg (5760 x 3840, 22118400 pixels)
+Output:     output/mpi/pexels-olga-petrova-129200401-11232515_equalized.png
+Processes:  1
+Load:       270.337 ms
+Scatter:    8.212 ms
+Histogram:  15.6913 ms
+CDF + LUT:  0.0015 ms
+Transform:  13.4501 ms
+Gather:     8.0659 ms
+Save:       1812 ms
+Total:      2130.85 ms
+
+Image:      Grayscale images/pexels-ozberk-akbas-327511803-18149449.jpg (3060 x 4620, 14137200 pixels)
+Output:     output/mpi/pexels-ozberk-akbas-327511803-18149449_equalized.png
+Processes:  1
+Load:       191.69 ms
+Scatter:    7.6846 ms
+Histogram:  10.8595 ms
+CDF + LUT:  0.0018 ms
+Transform:  15.5324 ms
+Gather:     7.7698 ms
+Save:       1202.6 ms
+Total:      1439.24 ms
+
+Image:      Grayscale images/pexels-ozberk-akbas-327511803-18149449.jpg (3060 x 4620, 14137200 pixels)
+Output:     output/mpi/pexels-ozberk-akbas-327511803-18149449_equalized.png
+Processes:  1
+Load:       152.437 ms
+Scatter:    7.4515 ms
+Histogram:  10.2142 ms
+CDF + LUT:  0.0016 ms
+Transform:  9.7664 ms
+Gather:     4.8768 ms
+Save:       1101.94 ms
+Total:      1288.12 ms
+
+Image:      Grayscale images/pexels-ozberk-akbas-327511803-18149449.jpg (3060 x 4620, 14137200 pixels)
+Output:     output/mpi/pexels-ozberk-akbas-327511803-18149449_equalized.png
+Processes:  1
+Load:       97.1277 ms
+Scatter:    3.9145 ms
+Histogram:  5.304 ms
+CDF + LUT:  0.0012 ms
+Transform:  6.8224 ms
+Gather:     4.0492 ms
+Save:       770.654 ms
+Total:      888.752 ms
+
+Image:      Grayscale images/pexels-ozberk-akbas-327511803-18149449.jpg (3060 x 4620, 14137200 pixels)
+Output:     output/mpi/pexels-ozberk-akbas-327511803-18149449_equalized.png
+Processes:  1
+Load:       143.047 ms
+Scatter:    5.0851 ms
+Histogram:  11.2214 ms
+CDF + LUT:  0.0016 ms
+Transform:  13.2761 ms
+Gather:     7.5721 ms
+Save:       1155.02 ms
+Total:      1337.52 ms
+
+Image:      Grayscale images/pexels-ozberk-akbas-327511803-18149449.jpg (3060 x 4620, 14137200 pixels)
+Output:     output/mpi/pexels-ozberk-akbas-327511803-18149449_equalized.png
+Processes:  1
+Load:       93.5448 ms
+Scatter:    4.1445 ms
+Histogram:  4.9787 ms
+CDF + LUT:  0.0013 ms
+Transform:  6.5245 ms
+Gather:     5.4721 ms
+Save:       757.237 ms
+Total:      872.796 ms
+
+Image:      Grayscale images/pexels-paul-417943131-28388905.jpg (3368 x 6000, 20208000 pixels)
+Output:     output/mpi/pexels-paul-417943131-28388905_equalized.png
+Processes:  1
+Load:       202.434 ms
+Scatter:    8.0492 ms
+Histogram:  20.5559 ms
+CDF + LUT:  0.0018 ms
+Transform:  14.3561 ms
+Gather:     8.0541 ms
+Save:       1423.03 ms
+Total:      1678.55 ms
+
+Image:      Grayscale images/pexels-paul-417943131-28388905.jpg (3368 x 6000, 20208000 pixels)
+Output:     output/mpi/pexels-paul-417943131-28388905_equalized.png
+Processes:  1
+Load:       132.82 ms
+Scatter:    7.0198 ms
+Histogram:  9.9494 ms
+CDF + LUT:  0.0013 ms
+Transform:  10.9081 ms
+Gather:     7.0407 ms
+Save:       877.851 ms
+Total:      1048.27 ms
+
+Image:      Grayscale images/pexels-paul-417943131-28388905.jpg (3368 x 6000, 20208000 pixels)
+Output:     output/mpi/pexels-paul-417943131-28388905_equalized.png
+Processes:  1
+Load:       187.431 ms
+Scatter:    7.1724 ms
+Histogram:  12.512 ms
+CDF + LUT:  0.0021 ms
+Transform:  21.1373 ms
+Gather:     10.9193 ms
+Save:       1434 ms
+Total:      1677.5 ms
+
+Image:      Grayscale images/pexels-paul-417943131-28388905.jpg (3368 x 6000, 20208000 pixels)
+Output:     output/mpi/pexels-paul-417943131-28388905_equalized.png
+Processes:  1
+Load:       176.578 ms
+Scatter:    8.1134 ms
+Histogram:  18.2972 ms
+CDF + LUT:  0.0017 ms
+Transform:  22.0904 ms
+Gather:     14.01 ms
+Save:       1321.43 ms
+Total:      1564.92 ms
+
+Image:      Grayscale images/pexels-paul-417943131-28388905.jpg (3368 x 6000, 20208000 pixels)
+Output:     output/mpi/pexels-paul-417943131-28388905_equalized.png
+Processes:  1
+Load:       222.185 ms
+Scatter:    9.2825 ms
+Histogram:  14.1823 ms
+CDF + LUT:  0.0018 ms
+Transform:  18.1364 ms
+Gather:     13.5001 ms
+Save:       1484.47 ms
+Total:      1766.16 ms
+
+Image:      Grayscale images/pexels-pedro-colon-387365418-14724247.jpg (3000 x 2249, 6747000 pixels)
+Output:     output/mpi/pexels-pedro-colon-387365418-14724247_equalized.png
+Processes:  1
+Load:       67.7458 ms
+Scatter:    2.3466 ms
+Histogram:  2.4945 ms
+CDF + LUT:  0.0013 ms
+Transform:  4.3553 ms
+Gather:     2.317 ms
+Save:       416.426 ms
+Total:      496.642 ms
+
+Image:      Grayscale images/pexels-pedro-colon-387365418-14724247.jpg (3000 x 2249, 6747000 pixels)
+Output:     output/mpi/pexels-pedro-colon-387365418-14724247_equalized.png
+Processes:  1
+Load:       93.1682 ms
+Scatter:    2.7904 ms
+Histogram:  5.5068 ms
+CDF + LUT:  0.0017 ms
+Transform:  6.9811 ms
+Gather:     2.8995 ms
+Save:       609.057 ms
+Total:      721.946 ms
+
+Image:      Grayscale images/pexels-pedro-colon-387365418-14724247.jpg (3000 x 2249, 6747000 pixels)
+Output:     output/mpi/pexels-pedro-colon-387365418-14724247_equalized.png
+Processes:  1
+Load:       91.9544 ms
+Scatter:    3.8493 ms
+Histogram:  5.595 ms
+CDF + LUT:  0.0019 ms
+Transform:  7.7996 ms
+Gather:     3.6817 ms
+Save:       596.325 ms
+Total:      710.332 ms
+
+Image:      Grayscale images/pexels-pedro-colon-387365418-14724247.jpg (3000 x 2249, 6747000 pixels)
+Output:     output/mpi/pexels-pedro-colon-387365418-14724247_equalized.png
+Processes:  1
+Load:       56.6969 ms
+Scatter:    1.754 ms
+Histogram:  2.1671 ms
+CDF + LUT:  0.0012 ms
+Transform:  3.0717 ms
+Gather:     1.6237 ms
+Save:       376.175 ms
+Total:      441.901 ms
+
+Image:      Grayscale images/pexels-pedro-colon-387365418-14724247.jpg (3000 x 2249, 6747000 pixels)
+Output:     output/mpi/pexels-pedro-colon-387365418-14724247_equalized.png
+Processes:  1
+Load:       56.1857 ms
+Scatter:    2.0823 ms
+Histogram:  2.1671 ms
+CDF + LUT:  0.0011 ms
+Transform:  3.0447 ms
+Gather:     1.6625 ms
+Save:       518.524 ms
+Total:      584.097 ms
+
+Image:      Grayscale images/pexels-pedro-hoy-106558307-9530712.jpg (4160 x 4497, 18707520 pixels)
+Output:     output/mpi/pexels-pedro-hoy-106558307-9530712_equalized.png
+Processes:  1
+Load:       207.753 ms
+Scatter:    6.0186 ms
+Histogram:  9.099 ms
+CDF + LUT:  0.0014 ms
+Transform:  10.2463 ms
+Gather:     6.186 ms
+Save:       1591.1 ms
+Total:      1832.14 ms
+
+Image:      Grayscale images/pexels-pedro-hoy-106558307-9530712.jpg (4160 x 4497, 18707520 pixels)
+Output:     output/mpi/pexels-pedro-hoy-106558307-9530712_equalized.png
+Processes:  1
+Load:       127.332 ms
+Scatter:    5.1677 ms
+Histogram:  7.1899 ms
+CDF + LUT:  0.0011 ms
+Transform:  8.5656 ms
+Gather:     5.8404 ms
+Save:       1185.71 ms
+Total:      1340.87 ms
+
+Image:      Grayscale images/pexels-pedro-hoy-106558307-9530712.jpg (4160 x 4497, 18707520 pixels)
+Output:     output/mpi/pexels-pedro-hoy-106558307-9530712_equalized.png
+Processes:  1
+Load:       184.477 ms
+Scatter:    6.1742 ms
+Histogram:  9.4933 ms
+CDF + LUT:  0.0015 ms
+Transform:  10.8759 ms
+Gather:     6.6432 ms
+Save:       1552.65 ms
+Total:      1772.29 ms
+
+Image:      Grayscale images/pexels-pedro-hoy-106558307-9530712.jpg (4160 x 4497, 18707520 pixels)
+Output:     output/mpi/pexels-pedro-hoy-106558307-9530712_equalized.png
+Processes:  1
+Load:       193.498 ms
+Scatter:    7.6885 ms
+Histogram:  11.1643 ms
+CDF + LUT:  0.0016 ms
+Transform:  13.2632 ms
+Gather:     10.1851 ms
+Save:       1619.26 ms
+Total:      1857.29 ms
+
+Image:      Grayscale images/pexels-pedro-hoy-106558307-9530712.jpg (4160 x 4497, 18707520 pixels)
+Output:     output/mpi/pexels-pedro-hoy-106558307-9530712_equalized.png
+Processes:  1
+Load:       205.151 ms
+Scatter:    8.3227 ms
+Histogram:  9.1649 ms
+CDF + LUT:  0.0014 ms
+Transform:  11.5099 ms
+Gather:     6.7908 ms
+Save:       1575.07 ms
+Total:      1818.12 ms
+
+Image:      Grayscale images/pexels-rina-mayer-87688012-16898258.jpg (1707 x 2560, 4369920 pixels)
+Output:     output/mpi/pexels-rina-mayer-87688012-16898258_equalized.png
+Processes:  1
+Load:       47.4784 ms
+Scatter:    1.4857 ms
+Histogram:  1.643 ms
+CDF + LUT:  0.0019 ms
+Transform:  2.5949 ms
+Gather:     1.5888 ms
+Save:       398.443 ms
+Total:      453.611 ms
+
+Image:      Grayscale images/pexels-rina-mayer-87688012-16898258.jpg (1707 x 2560, 4369920 pixels)
+Output:     output/mpi/pexels-rina-mayer-87688012-16898258_equalized.png
+Processes:  1
+Load:       46.7199 ms
+Scatter:    1.5105 ms
+Histogram:  2.7883 ms
+CDF + LUT:  0.0019 ms
+Transform:  4.2139 ms
+Gather:     1.4719 ms
+Save:       385.553 ms
+Total:      442.793 ms
+
+Image:      Grayscale images/pexels-rina-mayer-87688012-16898258.jpg (1707 x 2560, 4369920 pixels)
+Output:     output/mpi/pexels-rina-mayer-87688012-16898258_equalized.png
+Processes:  1
+Load:       55.9361 ms
+Scatter:    2.1214 ms
+Histogram:  3.4717 ms
+CDF + LUT:  0.0018 ms
+Transform:  5.2427 ms
+Gather:     2.2068 ms
+Save:       424.567 ms
+Total:      494.503 ms
+
+Image:      Grayscale images/pexels-rina-mayer-87688012-16898258.jpg (1707 x 2560, 4369920 pixels)
+Output:     output/mpi/pexels-rina-mayer-87688012-16898258_equalized.png
+Processes:  1
+Load:       51.2827 ms
+Scatter:    2.488 ms
+Histogram:  3.0237 ms
+CDF + LUT:  0.0015 ms
+Transform:  4.4926 ms
+Gather:     2.0204 ms
+Save:       380.947 ms
+Total:      445.128 ms
+
+Image:      Grayscale images/pexels-rina-mayer-87688012-16898258.jpg (1707 x 2560, 4369920 pixels)
+Output:     output/mpi/pexels-rina-mayer-87688012-16898258_equalized.png
+Processes:  1
+Load:       55.5352 ms
+Scatter:    2.9922 ms
+Histogram:  3.0749 ms
+CDF + LUT:  0.0023 ms
+Transform:  5.2793 ms
+Gather:     2.0079 ms
+Save:       401.226 ms
+Total:      470.818 ms
+
+Image:      Grayscale images/pexels-roman-odintsov-6332411.jpg (4168 x 2779, 11582872 pixels)
+Output:     output/mpi/pexels-roman-odintsov-6332411_equalized.png
+Processes:  1
+Load:       79.7237 ms
+Scatter:    3.9569 ms
+Histogram:  4.4436 ms
+CDF + LUT:  0.0013 ms
+Transform:  6.5388 ms
+Gather:     4.0615 ms
+Save:       626.441 ms
+Total:      726.733 ms
+
+Image:      Grayscale images/pexels-roman-odintsov-6332411.jpg (4168 x 2779, 11582872 pixels)
+Output:     output/mpi/pexels-roman-odintsov-6332411_equalized.png
+Processes:  1
+Load:       102.024 ms
+Scatter:    3.5824 ms
+Histogram:  7.3665 ms
+CDF + LUT:  0.0017 ms
+Transform:  11.4057 ms
+Gather:     4.5665 ms
+Save:       1008.27 ms
+Total:      1138.42 ms
+
+Image:      Grayscale images/pexels-roman-odintsov-6332411.jpg (4168 x 2779, 11582872 pixels)
+Output:     output/mpi/pexels-roman-odintsov-6332411_equalized.png
+Processes:  1
+Load:       125.815 ms
+Scatter:    3.5934 ms
+Histogram:  5.7067 ms
+CDF + LUT:  0.0015 ms
+Transform:  6.6995 ms
+Gather:     3.4768 ms
+Save:       911.058 ms
+Total:      1057.26 ms
+
+Image:      Grayscale images/pexels-roman-odintsov-6332411.jpg (4168 x 2779, 11582872 pixels)
+Output:     output/mpi/pexels-roman-odintsov-6332411_equalized.png
+Processes:  1
+Load:       89.9604 ms
+Scatter:    3.0332 ms
+Histogram:  4.3983 ms
+CDF + LUT:  0.0014 ms
+Transform:  5.4846 ms
+Gather:     3.6388 ms
+Save:       615.268 ms
+Total:      722.787 ms
+
+Image:      Grayscale images/pexels-roman-odintsov-6332411.jpg (4168 x 2779, 11582872 pixels)
+Output:     output/mpi/pexels-roman-odintsov-6332411_equalized.png
+Processes:  1
+Load:       93.6351 ms
+Scatter:    4.7147 ms
+Histogram:  8.5385 ms
+CDF + LUT:  0.0014 ms
+Transform:  9.7497 ms
+Gather:     4.9814 ms
+Save:       810.605 ms
+Total:      934.348 ms
+
+Image:      Grayscale images/pexels-seyda-nur-yuce-70589496-14025491.jpg (3902 x 5853, 22838406 pixels)
+Output:     output/mpi/pexels-seyda-nur-yuce-70589496-14025491_equalized.png
+Processes:  1
+Load:       200.793 ms
+Scatter:    9.9859 ms
+Histogram:  26.5841 ms
+CDF + LUT:  0.0016 ms
+Transform:  13.2444 ms
+Gather:     7.3255 ms
+Save:       1260.72 ms
+Total:      1520.36 ms
+
+Image:      Grayscale images/pexels-seyda-nur-yuce-70589496-14025491.jpg (3902 x 5853, 22838406 pixels)
+Output:     output/mpi/pexels-seyda-nur-yuce-70589496-14025491_equalized.png
+Processes:  1
+Load:       190.775 ms
+Scatter:    9.4527 ms
+Histogram:  24.8164 ms
+CDF + LUT:  0.0016 ms
+Transform:  20.7322 ms
+Gather:     11.302 ms
+Save:       1185 ms
+Total:      1445.42 ms
+
+Image:      Grayscale images/pexels-seyda-nur-yuce-70589496-14025491.jpg (3902 x 5853, 22838406 pixels)
+Output:     output/mpi/pexels-seyda-nur-yuce-70589496-14025491_equalized.png
+Processes:  1
+Load:       176.524 ms
+Scatter:    7.3009 ms
+Histogram:  18.8386 ms
+CDF + LUT:  0.0017 ms
+Transform:  12.9725 ms
+Gather:     7.4283 ms
+Save:       1305.28 ms
+Total:      1530.09 ms
+
+Image:      Grayscale images/pexels-seyda-nur-yuce-70589496-14025491.jpg (3902 x 5853, 22838406 pixels)
+Output:     output/mpi/pexels-seyda-nur-yuce-70589496-14025491_equalized.png
+Processes:  1
+Load:       193.514 ms
+Scatter:    10.0071 ms
+Histogram:  25.5318 ms
+CDF + LUT:  0.0016 ms
+Transform:  23.8162 ms
+Gather:     10.2682 ms
+Save:       1363.78 ms
+Total:      1629.59 ms
+
+Image:      Grayscale images/pexels-seyda-nur-yuce-70589496-14025491.jpg (3902 x 5853, 22838406 pixels)
+Output:     output/mpi/pexels-seyda-nur-yuce-70589496-14025491_equalized.png
+Processes:  1
+Load:       169.554 ms
+Scatter:    7.0375 ms
+Histogram:  22.4579 ms
+CDF + LUT:  0.0016 ms
+Transform:  17.5424 ms
+Gather:     7.2409 ms
+Save:       1321.65 ms
+Total:      1547.75 ms
+
+Image:      Grayscale images/pexels-sonny-13722428.jpg (3264 x 4352, 14204928 pixels)
+Output:     output/mpi/pexels-sonny-13722428_equalized.png
+Processes:  1
+Load:       93.6972 ms
+Scatter:    3.9442 ms
+Histogram:  4.5685 ms
+CDF + LUT:  0.0012 ms
+Transform:  6.5881 ms
+Gather:     4.4514 ms
+Save:       799.852 ms
+Total:      914.003 ms
+
+Image:      Grayscale images/pexels-sonny-13722428.jpg (3264 x 4352, 14204928 pixels)
+Output:     output/mpi/pexels-sonny-13722428_equalized.png
+Processes:  1
+Load:       132.48 ms
+Scatter:    4.1102 ms
+Histogram:  4.7511 ms
+CDF + LUT:  0.0013 ms
+Transform:  6.9269 ms
+Gather:     4.817 ms
+Save:       1206.33 ms
+Total:      1360.78 ms
+
+Image:      Grayscale images/pexels-sonny-13722428.jpg (3264 x 4352, 14204928 pixels)
+Output:     output/mpi/pexels-sonny-13722428_equalized.png
+Processes:  1
+Load:       96.4995 ms
+Scatter:    4.3263 ms
+Histogram:  4.683 ms
+CDF + LUT:  0.0012 ms
+Transform:  7.8139 ms
+Gather:     4.624 ms
+Save:       785.887 ms
+Total:      905.74 ms
+
+Image:      Grayscale images/pexels-sonny-13722428.jpg (3264 x 4352, 14204928 pixels)
+Output:     output/mpi/pexels-sonny-13722428_equalized.png
+Processes:  1
+Load:       132.426 ms
+Scatter:    5.7949 ms
+Histogram:  11.4401 ms
+CDF + LUT:  0.0015 ms
+Transform:  13.772 ms
+Gather:     5.1556 ms
+Save:       1258.77 ms
+Total:      1429 ms
+
+Image:      Grayscale images/pexels-sonny-13722428.jpg (3264 x 4352, 14204928 pixels)
+Output:     output/mpi/pexels-sonny-13722428_equalized.png
+Processes:  1
+Load:       145.308 ms
+Scatter:    4.5252 ms
+Histogram:  5.9145 ms
+CDF + LUT:  0.0016 ms
+Transform:  8.0662 ms
+Gather:     4.376 ms
+Save:       1257.84 ms
+Total:      1427.14 ms
+
+Image:      Grayscale images/pexels-sourav-majumdar-22992361-6646456.jpg (5568 x 3712, 20668416 pixels)
+Output:     output/mpi/pexels-sourav-majumdar-22992361-6646456_equalized.png
+Processes:  1
+Load:       226.026 ms
+Scatter:    11.4006 ms
+Histogram:  22.2567 ms
+CDF + LUT:  0.0018 ms
+Transform:  22.6967 ms
+Gather:     10.9927 ms
+Save:       1418.07 ms
+Total:      1713.76 ms
+
+Image:      Grayscale images/pexels-sourav-majumdar-22992361-6646456.jpg (5568 x 3712, 20668416 pixels)
+Output:     output/mpi/pexels-sourav-majumdar-22992361-6646456_equalized.png
+Processes:  1
+Load:       200.358 ms
+Scatter:    10.0162 ms
+Histogram:  20.8819 ms
+CDF + LUT:  0.0016 ms
+Transform:  12.459 ms
+Gather:     8.0046 ms
+Save:       1333.83 ms
+Total:      1588.46 ms
+
+Image:      Grayscale images/pexels-sourav-majumdar-22992361-6646456.jpg (5568 x 3712, 20668416 pixels)
+Output:     output/mpi/pexels-sourav-majumdar-22992361-6646456_equalized.png
+Processes:  1
+Load:       187.857 ms
+Scatter:    9.2745 ms
+Histogram:  16.8029 ms
+CDF + LUT:  0.0016 ms
+Transform:  11.4585 ms
+Gather:     7.3984 ms
+Save:       1397.39 ms
+Total:      1634.41 ms
+
+Image:      Grayscale images/pexels-sourav-majumdar-22992361-6646456.jpg (5568 x 3712, 20668416 pixels)
+Output:     output/mpi/pexels-sourav-majumdar-22992361-6646456_equalized.png
+Processes:  1
+Load:       122.12 ms
+Scatter:    5.6262 ms
+Histogram:  9.9856 ms
+CDF + LUT:  0.0011 ms
+Transform:  10.0458 ms
+Gather:     6.2675 ms
+Save:       888.394 ms
+Total:      1043.64 ms
+
+Image:      Grayscale images/pexels-sourav-majumdar-22992361-6646456.jpg (5568 x 3712, 20668416 pixels)
+Output:     output/mpi/pexels-sourav-majumdar-22992361-6646456_equalized.png
+Processes:  1
+Load:       120.291 ms
+Scatter:    5.7279 ms
+Histogram:  9.823 ms
+CDF + LUT:  0.0013 ms
+Transform:  9.7954 ms
+Gather:     5.7233 ms
+Save:       876.073 ms
+Total:      1028.58 ms
+
+Image:      Grayscale images/pexels-subarna-8157623.jpg (7220 x 4813, 34749860 pixels)
+Output:     output/mpi/pexels-subarna-8157623_equalized.png
+Processes:  1
+Load:       188.674 ms
+Scatter:    10.3434 ms
+Histogram:  19.6747 ms
+CDF + LUT:  0.0017 ms
+Transform:  17.6594 ms
+Gather:     10.5862 ms
+Save:       1425.3 ms
+Total:      1674.16 ms
+
+Image:      Grayscale images/pexels-subarna-8157623.jpg (7220 x 4813, 34749860 pixels)
+Output:     output/mpi/pexels-subarna-8157623_equalized.png
+Processes:  1
+Load:       233.794 ms
+Scatter:    10.9976 ms
+Histogram:  19.2728 ms
+CDF + LUT:  0.0013 ms
+Transform:  17.7043 ms
+Gather:     12.3729 ms
+Save:       1904.31 ms
+Total:      2200.69 ms
+
+Image:      Grayscale images/pexels-subarna-8157623.jpg (7220 x 4813, 34749860 pixels)
+Output:     output/mpi/pexels-subarna-8157623_equalized.png
+Processes:  1
+Load:       272.815 ms
+Scatter:    10.5646 ms
+Histogram:  24.9662 ms
+CDF + LUT:  0.0015 ms
+Transform:  16.8645 ms
+Gather:     9.8394 ms
+Save:       2150.4 ms
+Total:      2488.57 ms
+
+Image:      Grayscale images/pexels-subarna-8157623.jpg (7220 x 4813, 34749860 pixels)
+Output:     output/mpi/pexels-subarna-8157623_equalized.png
+Processes:  1
+Load:       177.449 ms
+Scatter:    9.8 ms
+Histogram:  19.2848 ms
+CDF + LUT:  0.0012 ms
+Transform:  16.0834 ms
+Gather:     10.1599 ms
+Save:       1416.36 ms
+Total:      1651.2 ms
+
+Image:      Grayscale images/pexels-subarna-8157623.jpg (7220 x 4813, 34749860 pixels)
+Output:     output/mpi/pexels-subarna-8157623_equalized.png
+Processes:  1
+Load:       262.278 ms
+Scatter:    14.7038 ms
+Histogram:  25.2401 ms
+CDF + LUT:  0.0018 ms
+Transform:  16.5072 ms
+Gather:     14.7868 ms
+Save:       1952.97 ms
+Total:      2289.86 ms
+
+Image:      Grayscale images/pexels-szafran-17567641.jpg (3264 x 4896, 15980544 pixels)
+Output:     output/mpi/pexels-szafran-17567641_equalized.png
+Processes:  1
+Load:       161.665 ms
+Scatter:    7.0111 ms
+Histogram:  14.8317 ms
+CDF + LUT:  0.0018 ms
+Transform:  14.1701 ms
+Gather:     5.0062 ms
+Save:       1067.78 ms
+Total:      1271.73 ms
+
+Image:      Grayscale images/pexels-szafran-17567641.jpg (3264 x 4896, 15980544 pixels)
+Output:     output/mpi/pexels-szafran-17567641_equalized.png
+Processes:  1
+Load:       129.477 ms
+Scatter:    8.0903 ms
+Histogram:  14.5167 ms
+CDF + LUT:  0.0016 ms
+Transform:  15.8842 ms
+Gather:     7.5745 ms
+Save:       1130.35 ms
+Total:      1307.72 ms
+
+Image:      Grayscale images/pexels-szafran-17567641.jpg (3264 x 4896, 15980544 pixels)
+Output:     output/mpi/pexels-szafran-17567641_equalized.png
+Processes:  1
+Load:       88.3525 ms
+Scatter:    4.3593 ms
+Histogram:  7.1834 ms
+CDF + LUT:  0.0016 ms
+Transform:  7.4762 ms
+Gather:     4.5619 ms
+Save:       702.521 ms
+Total:      815.392 ms
+
+Image:      Grayscale images/pexels-szafran-17567641.jpg (3264 x 4896, 15980544 pixels)
+Output:     output/mpi/pexels-szafran-17567641_equalized.png
+Processes:  1
+Load:       128.425 ms
+Scatter:    7.4101 ms
+Histogram:  14.3524 ms
+CDF + LUT:  0.0017 ms
+Transform:  16.3326 ms
+Gather:     7.761 ms
+Save:       1089.84 ms
+Total:      1265.97 ms
+
+Image:      Grayscale images/pexels-szafran-17567641.jpg (3264 x 4896, 15980544 pixels)
+Output:     output/mpi/pexels-szafran-17567641_equalized.png
+Processes:  1
+Load:       145.055 ms
+Scatter:    5.3228 ms
+Histogram:  9.7266 ms
+CDF + LUT:  0.0016 ms
+Transform:  7.2615 ms
+Gather:     4.3195 ms
+Save:       1093.46 ms
+Total:      1266.31 ms
+
+Image:      Grayscale images/pexels-szafran-17681628.jpg (4912 x 3264, 16032768 pixels)
+Output:     output/mpi/pexels-szafran-17681628_equalized.png
+Processes:  1
+Load:       177.873 ms
+Scatter:    6.2979 ms
+Histogram:  12.1339 ms
+CDF + LUT:  0.0018 ms
+Transform:  17.2993 ms
+Gather:     7.0086 ms
+Save:       1427.01 ms
+Total:      1650.06 ms
+
+Image:      Grayscale images/pexels-szafran-17681628.jpg (4912 x 3264, 16032768 pixels)
+Output:     output/mpi/pexels-szafran-17681628_equalized.png
+Processes:  1
+Load:       171.577 ms
+Scatter:    7.0833 ms
+Histogram:  7.7888 ms
+CDF + LUT:  0.0017 ms
+Transform:  10.4163 ms
+Gather:     5.3451 ms
+Save:       1383.2 ms
+Total:      1586.75 ms
+
+Image:      Grayscale images/pexels-szafran-17681628.jpg (4912 x 3264, 16032768 pixels)
+Output:     output/mpi/pexels-szafran-17681628_equalized.png
+Processes:  1
+Load:       147.706 ms
+Scatter:    5.5578 ms
+Histogram:  8.1602 ms
+CDF + LUT:  0.0017 ms
+Transform:  9.4736 ms
+Gather:     5.8203 ms
+Save:       1293.78 ms
+Total:      1471.92 ms
+
+Image:      Grayscale images/pexels-szafran-17681628.jpg (4912 x 3264, 16032768 pixels)
+Output:     output/mpi/pexels-szafran-17681628_equalized.png
+Processes:  1
+Load:       167.142 ms
+Scatter:    8.5105 ms
+Histogram:  12.0091 ms
+CDF + LUT:  0.002 ms
+Transform:  12.0282 ms
+Gather:     8.5632 ms
+Save:       1337.98 ms
+Total:      1548.08 ms
+
+Image:      Grayscale images/pexels-szafran-17681628.jpg (4912 x 3264, 16032768 pixels)
+Output:     output/mpi/pexels-szafran-17681628_equalized.png
+Processes:  1
+Load:       179.664 ms
+Scatter:    5.2738 ms
+Histogram:  6.9069 ms
+CDF + LUT:  0.0015 ms
+Transform:  9.4671 ms
+Gather:     5.809 ms
+Save:       1366.7 ms
+Total:      1575.45 ms
+
+Image:      Grayscale images/pexels-thecactusena-18148613.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-thecactusena-18148613_equalized.png
+Processes:  1
+Load:       154.967 ms
+Scatter:    7.1258 ms
+Histogram:  15.432 ms
+CDF + LUT:  0.001 ms
+Transform:  12.6878 ms
+Gather:     8.3451 ms
+Save:       932.144 ms
+Total:      1132.8 ms
+
+Image:      Grayscale images/pexels-thecactusena-18148613.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-thecactusena-18148613_equalized.png
+Processes:  1
+Load:       214.32 ms
+Scatter:    7.2556 ms
+Histogram:  22.642 ms
+CDF + LUT:  0.0015 ms
+Transform:  14.6289 ms
+Gather:     8.5225 ms
+Save:       1452.75 ms
+Total:      1722.49 ms
+
+Image:      Grayscale images/pexels-thecactusena-18148613.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-thecactusena-18148613_equalized.png
+Processes:  1
+Load:       214.014 ms
+Scatter:    8.9445 ms
+Histogram:  24.6313 ms
+CDF + LUT:  0.0016 ms
+Transform:  19.5833 ms
+Gather:     10.7449 ms
+Save:       1399.36 ms
+Total:      1680.25 ms
+
+Image:      Grayscale images/pexels-thecactusena-18148613.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-thecactusena-18148613_equalized.png
+Processes:  1
+Load:       195.006 ms
+Scatter:    10.8545 ms
+Histogram:  30.8845 ms
+CDF + LUT:  0.0016 ms
+Transform:  19.6775 ms
+Gather:     10.5055 ms
+Save:       1537.76 ms
+Total:      1807.29 ms
+
+Image:      Grayscale images/pexels-thecactusena-18148613.jpg (6000 x 4000, 24000000 pixels)
+Output:     output/mpi/pexels-thecactusena-18148613_equalized.png
+Processes:  1
+Load:       219.83 ms
+Scatter:    9.8392 ms
+Histogram:  23.9906 ms
+CDF + LUT:  0.0014 ms
+Transform:  13.5849 ms
+Gather:     7.5561 ms
+Save:       7234.86 ms
+Total:      7511.5 ms
+
+Image:      Grayscale images/pexels-thom-gonzalez-3126166-12198273.jpg (3000 x 3999, 11997000 pixels)
+Output:     output/mpi/pexels-thom-gonzalez-3126166-12198273_equalized.png
+Processes:  1
+Load:       87.5239 ms
+Scatter:    4.5122 ms
+Histogram:  5.9803 ms
+CDF + LUT:  0.0014 ms
+Transform:  6.5141 ms
+Gather:     3.5105 ms
+Save:       659.383 ms
+Total:      768.176 ms
+
+Image:      Grayscale images/pexels-thom-gonzalez-3126166-12198273.jpg (3000 x 3999, 11997000 pixels)
+Output:     output/mpi/pexels-thom-gonzalez-3126166-12198273_equalized.png
+Processes:  1
+Load:       88.8511 ms
+Scatter:    3.6021 ms
+Histogram:  10.7066 ms
+CDF + LUT:  0.0019 ms
+Transform:  12.2686 ms
+Gather:     4.7854 ms
+Save:       797.294 ms
+Total:      918.809 ms
+
+Image:      Grayscale images/pexels-thom-gonzalez-3126166-12198273.jpg (3000 x 3999, 11997000 pixels)
+Output:     output/mpi/pexels-thom-gonzalez-3126166-12198273_equalized.png
+Processes:  1
+Load:       92.0949 ms
+Scatter:    3.9187 ms
+Histogram:  11.8009 ms
+CDF + LUT:  0.0017 ms
+Transform:  11.439 ms
+Gather:     4.127 ms
+Save:       748.238 ms
+Total:      872.948 ms
+
+Image:      Grayscale images/pexels-thom-gonzalez-3126166-12198273.jpg (3000 x 3999, 11997000 pixels)
+Output:     output/mpi/pexels-thom-gonzalez-3126166-12198273_equalized.png
+Processes:  1
+Load:       67.278 ms
+Scatter:    3.1785 ms
+Histogram:  5.4683 ms
+CDF + LUT:  0.0014 ms
+Transform:  5.6894 ms
+Gather:     3.6516 ms
+Save:       513.261 ms
+Total:      599.563 ms
+
+Image:      Grayscale images/pexels-thom-gonzalez-3126166-12198273.jpg (3000 x 3999, 11997000 pixels)
+Output:     output/mpi/pexels-thom-gonzalez-3126166-12198273_equalized.png
+Processes:  1
+Load:       88.9937 ms
+Scatter:    4.4393 ms
+Histogram:  8.1483 ms
+CDF + LUT:  0.0013 ms
+Transform:  5.8129 ms
+Gather:     3.3437 ms
+Save:       814.364 ms
+Total:      925.949 ms
+
+Image:      Grayscale images/pexels-vincent-de-leon-760475-1620691.jpg (3456 x 2304, 7962624 pixels)
+Output:     output/mpi/pexels-vincent-de-leon-760475-1620691_equalized.png
+Processes:  1
+Load:       74.516 ms
+Scatter:    2.3649 ms
+Histogram:  3.4788 ms
+CDF + LUT:  0.0016 ms
+Transform:  4.4618 ms
+Gather:     2.3575 ms
+Save:       693.979 ms
+Total:      781.924 ms
+
+Image:      Grayscale images/pexels-vincent-de-leon-760475-1620691.jpg (3456 x 2304, 7962624 pixels)
+Output:     output/mpi/pexels-vincent-de-leon-760475-1620691_equalized.png
+Processes:  1
+Load:       83.6889 ms
+Scatter:    2.8836 ms
+Histogram:  4.4009 ms
+CDF + LUT:  0.0015 ms
+Transform:  5.8335 ms
+Gather:     2.7345 ms
+Save:       670.569 ms
+Total:      770.873 ms
+
+Image:      Grayscale images/pexels-vincent-de-leon-760475-1620691.jpg (3456 x 2304, 7962624 pixels)
+Output:     output/mpi/pexels-vincent-de-leon-760475-1620691_equalized.png
+Processes:  1
+Load:       81.4577 ms
+Scatter:    4.297 ms
+Histogram:  6.8381 ms
+CDF + LUT:  0.0021 ms
+Transform:  6.2926 ms
+Gather:     2.9165 ms
+Save:       711.795 ms
+Total:      814.894 ms
+
+Image:      Grayscale images/pexels-vincent-de-leon-760475-1620691.jpg (3456 x 2304, 7962624 pixels)
+Output:     output/mpi/pexels-vincent-de-leon-760475-1620691_equalized.png
+Processes:  1
+Load:       48.7951 ms
+Scatter:    2.2623 ms
+Histogram:  2.639 ms
+CDF + LUT:  0.0014 ms
+Transform:  3.8076 ms
+Gather:     2.2384 ms
+Save:       434.726 ms
+Total:      495.149 ms
+
+Image:      Grayscale images/pexels-vincent-de-leon-760475-1620691.jpg (3456 x 2304, 7962624 pixels)
+Output:     output/mpi/pexels-vincent-de-leon-760475-1620691_equalized.png
+Processes:  1
+Load:       47.461 ms
+Scatter:    2.1623 ms
+Histogram:  2.6464 ms
+CDF + LUT:  0.0011 ms
+Transform:  3.8137 ms
+Gather:     2.1456 ms
+Save:       431.344 ms
+Total:      490.322 ms
+
+Image:      Grayscale images/pexels-vlad-fonsark-2175898-5805798.jpg (3840 x 5760, 22118400 pixels)
+Output:     output/mpi/pexels-vlad-fonsark-2175898-5805798_equalized.png
+Processes:  1
+Load:       240.1 ms
+Scatter:    9.5947 ms
+Histogram:  19.1977 ms
+CDF + LUT:  0.0019 ms
+Transform:  21.001 ms
+Gather:     9.2194 ms
+Save:       1845.23 ms
+Total:      2146.78 ms
+
+Image:      Grayscale images/pexels-vlad-fonsark-2175898-5805798.jpg (3840 x 5760, 22118400 pixels)
+Output:     output/mpi/pexels-vlad-fonsark-2175898-5805798_equalized.png
+Processes:  1
+Load:       202.733 ms
+Scatter:    8.1948 ms
+Histogram:  15.1886 ms
+CDF + LUT:  0.0013 ms
+Transform:  10.4365 ms
+Gather:     9.3277 ms
+Save:       1529.87 ms
+Total:      1778.29 ms
+
+Image:      Grayscale images/pexels-vlad-fonsark-2175898-5805798.jpg (3840 x 5760, 22118400 pixels)
+Output:     output/mpi/pexels-vlad-fonsark-2175898-5805798_equalized.png
+Processes:  1
+Load:       259.186 ms
+Scatter:    8.8985 ms
+Histogram:  16.563 ms
+CDF + LUT:  0.0017 ms
+Transform:  22.0307 ms
+Gather:     11.9183 ms
+Save:       1670.86 ms
+Total:      1993.1 ms
+
+Image:      Grayscale images/pexels-vlad-fonsark-2175898-5805798.jpg (3840 x 5760, 22118400 pixels)
+Output:     output/mpi/pexels-vlad-fonsark-2175898-5805798_equalized.png
+Processes:  1
+Load:       307.948 ms
+Scatter:    11.7691 ms
+Histogram:  18.8935 ms
+CDF + LUT:  0.0023 ms
+Transform:  23.4146 ms
+Gather:     12.2978 ms
+Save:       2275.67 ms
+Total:      2653.12 ms
+
+Image:      Grayscale images/pexels-vlad-fonsark-2175898-5805798.jpg (3840 x 5760, 22118400 pixels)
+Output:     output/mpi/pexels-vlad-fonsark-2175898-5805798_equalized.png
+Processes:  1
+Load:       166.016 ms
+Scatter:    8.044 ms
+Histogram:  9.33 ms
+CDF + LUT:  0.0016 ms
+Transform:  12.6984 ms
+Gather:     9.0066 ms
+Save:       1121.22 ms
+Total:      1329.41 ms
+
