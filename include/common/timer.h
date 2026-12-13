@@ -24,6 +24,13 @@ struct StageTimes {
     double transformMs = 0.0;
     double saveMs = 0.0;
     double totalMs = 0.0;
+    // MPI only (stay 0 in the sequential and OpenMP versions):
+    // scatterMs: dimension broadcast + sending the pixels to the ranks
+    //            (MPI_Scatterv)
+    // gatherMs:  output allocation on rank 0 + collecting the equalized
+    //            pixels back on rank 0 (MPI_Gatherv)
+    double scatterMs = 0.0;
+    double gatherMs = 0.0;
 };
 
 }  // namespace phe
