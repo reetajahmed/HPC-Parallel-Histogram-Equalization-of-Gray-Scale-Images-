@@ -2,6 +2,7 @@
 
 #include <cstddef>
 #include <cstdint>
+#include <stdexcept>
 
 #include "common/equalization.h"
 #include "common/histogram.h"
@@ -18,15 +19,23 @@ namespace phe {
 // Each stage is timed separately so it can be compared with OpenMP and MPI.
 Image equalizeSequential(const Image& input, StageTimes& times) {
     const size_t totalPixels = input.pixels.size();
+    // The LUT divides by the pixel count, so an empty image is an error (the
+    // OpenMP and MPI versions throw in the same case).
+    if (totalPixels == 0) {
+        throw invalid_argument("equalizeSequential: the image has no pixels");
+    }
     Timer timer;
 
     // Stage 1: histogram
     // One pass over all pixels; each pixel value (0..255) is used directly as
     // the index of its bin.
     timer.reset();
+    // The per-pixel loops use raw pointers, like the OpenMP and MPI loops (see
+    // the transform below for why).
+    const unsigned char* in = input.pixels.data();
     Histogram histogram{};  // {} sets all 256 counters to 0
     for (size_t i = 0; i < totalPixels; ++i) {
-        ++histogram[input.pixels[i]];
+        ++histogram[in[i]];
     }
     times.histogramMs = timer.elapsedMs();
 
@@ -48,8 +57,15 @@ Image equalizeSequential(const Image& input, StageTimes& times) {
     output.height = input.height;
     output.channels = 1;
     output.pixels.resize(totalPixels);
+    // Do not go back to output.pixels[i] = lut[input.pixels[i]]: a store
+    // through unsigned char may change any memory, including the vectors' own
+    // data pointers, so MSVC reloads them on every pixel. That made this loop
+    // 12.3 ms instead of 10.0 ms on a 24-million-pixel image, and OpenMP with
+    // 1 thread (pointer loop) looked faster than this version. With the same
+    // raw-pointer loop body in all versions, speedups measure parallelism only.
+    unsigned char* out = output.pixels.data();
     for (size_t i = 0; i < totalPixels; ++i) {
-        output.pixels[i] = lut[input.pixels[i]];
+        out[i] = lut[in[i]];
     }
     times.transformMs = timer.elapsedMs();
 

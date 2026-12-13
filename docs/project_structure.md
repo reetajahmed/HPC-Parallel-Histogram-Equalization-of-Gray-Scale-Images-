@@ -7,8 +7,9 @@
 | `include/<version>/`, `src/<version>/` | One implementation: `sequential`, `openmp` or `mpi` |
 | `src/<version>/main.cpp` | Entry point, kept separate so tests can link the implementation |
 | `libraries/` | External image I/O library (stb) |
-| `tests/` | CTest programs |
+| `tests/` | CTest programs (`test_helpers.h`: shared reference and test images) |
 | `output/<version>/` | Generated images (not in Git) |
-| `results/` | Benchmark data and graphs |
-| `scripts/` | Benchmark script |
-| `docs/` | Documentation |
+| `results/raw/<version>/` | Benchmark times, every run (`run_benchmarks.py`) |
+| `results/processed/`, `results/graphs/` | Medians, speedup, efficiency and graphs (`analyze_results.py`) |
+| `scripts/` | `run_benchmarks.py` (runs all versions) and `analyze_results.py` (tables and graphs) |
+| `docs/` | Documentation, dataset inventory, project description (PDF) |

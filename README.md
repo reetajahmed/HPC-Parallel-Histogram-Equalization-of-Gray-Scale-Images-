@@ -46,9 +46,26 @@ The OpenMP thread count is the optional argument; without it, OpenMP's default i
 OMP_NUM_THREADS=4 ./build/openmp "Grayscale images/image.jpg"
 ```
 
-## Benchmark (sequential vs OpenMP)
+## Tests
 
-`benchmark_openmp` loads each image once and times both versions on the same pixels, without I/O (histogram + CDF/LUT + transform). It reports the median of several runs, the speedup and the efficiency for 1, 2, 4, ... threads up to the OpenMP default, and checks that the outputs are identical.
+```bash
+ctest --test-dir build -C Release --output-on-failure
+```
+
+The tests check every version against an independent reference and that all three give identical pixels on the whole dataset. See [tests/README.md](tests/README.md).
+
+## Benchmark
+
+One method for all three versions, in one session on one machine: every dataset image, each run 5 times as a new process, the same thread and process counts (1, 2, 4, 8, 16), and the median per image. The runs are interleaved in a shuffled order, so drift of the machine during the hour-long run does not favour any version. Requires Python 3; the graphs also need `pip install matplotlib`.
+
+```bash
+python scripts/run_benchmarks.py      # writes results/raw/<version>/
+python scripts/analyze_results.py     # writes results/processed/ and results/graphs/
+```
+
+`python scripts/run_benchmarks.py --help` lists the options (runs, counts, versions, MPI launcher). The results and the analysis are in [results/README.md](results/README.md) and [docs/performance_analysis.md](docs/performance_analysis.md).
+
+`benchmark_openmp` is a quick in-process comparison of sequential and OpenMP only (no I/O, same loaded image). The report uses the scripts above, not this tool:
 
 ```bash
 ./build/benchmark_openmp "Grayscale images" 7 results/raw/openmp_benchmark.csv
@@ -61,9 +78,10 @@ The dataset is in `Grayscale images/`. See [docs/project_structure.md](docs/proj
 ## Development stages
 
 - [x] Project structure and build system
-- [ ] Final dataset and inventory
+- [x] Final dataset and inventory ([docs/dataset_info.md](docs/dataset_info.md))
 - [x] Image I/O
 - [x] Sequential and OpenMP implementations
 - [x] MPI implementation
-- [ ] Correctness tests (OpenMP: done, `test_openmp`)
-- [ ] Benchmarks and analysis
+- [x] Correctness tests
+- [x] Benchmarks and analysis
+- [ ] Report

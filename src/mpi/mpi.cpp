@@ -90,9 +90,12 @@ Image equalizeMpi(const Image& input, MPI_Comm comm, StageTimes& times) {
     // Stage 1: histogram
     MPI_Barrier(comm);
     timer.reset();
+    // Raw pointers, the same loop body as the sequential and OpenMP versions
+    // (src/sequential/sequential.cpp explains why: vector[i] is slower on MSVC).
+    const unsigned char* in = localData.data();
     Histogram localHistogram{};  // {} sets all 256 counters to 0
     for (int i = 0; i < localCount; ++i) {
-        ++localHistogram[localData[i]];
+        ++localHistogram[in[i]];
     }
     // Sum the local histograms bin by bin; every rank receives the result.
     // The counters are 64-bit (uint64_t), so the MPI type is MPI_UINT64_T;
@@ -118,8 +121,9 @@ Image equalizeMpi(const Image& input, MPI_Comm comm, StageTimes& times) {
     MPI_Barrier(comm);
     timer.reset();
     vector<unsigned char> localResult(localCount);
+    unsigned char* out = localResult.data();
     for (int i = 0; i < localCount; ++i) {
-        localResult[i] = lut[localData[i]];
+        out[i] = lut[in[i]];
     }
     localMs[kTransform] = timer.elapsedMs();
 
